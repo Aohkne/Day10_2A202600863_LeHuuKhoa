@@ -1,0 +1,5601 @@
+{
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+    "facets": {},
+    "total-results": 236656,
+    "items": [
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              29
+            ]
+          ],
+          "date-time": "2026-05-29T00:04:30Z",
+          "timestamp": 1780013070746,
+          "version": "3.53.1"
+        },
+        "reference-count": 0,
+        "publisher": "IOP Publishing",
+        "content-domain": {
+          "domain": []
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              9
+            ]
+          ]
+        },
+        "DOI": "10.1088/2515-7647/ae7491/v1/review3",
+        "type": "peer-review",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              28
+            ]
+          ],
+          "date-time": "2026-05-28T23:57:57Z",
+          "timestamp": 1780012677000
+        },
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Review for \"OptoChat: A large language model with retrieval augmented generation for optics\""
+        ],
+        "prefix": "10.1088",
+        "member": "266",
+        "review": {
+          "type": "referee-report",
+          "running-number": "PR2V1",
+          "revision-round": "1",
+          "stage": "pre-publication"
+        },
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              28
+            ]
+          ],
+          "date-time": "2026-05-28T23:57:59Z",
+          "timestamp": 1780012679000
+        },
+        "score": 45.92802,
+        "resource": {
+          "primary": {
+            "URL": "https://www.webofscience.com/api/gateway/wos/peer-review/10.1088/2515-7647/AE7491"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              9
+            ]
+          ]
+        },
+        "references-count": 0,
+        "URL": "https://doi.org/10.1088/2515-7647/ae7491/v1/review3",
+        "relation": {
+          "is-review-of": [
+            {
+              "id-type": "doi",
+              "id": "10.1088/2515-7647/AE7491",
+              "asserted-by": "subject"
+            }
+          ]
+        },
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              9
+            ]
+          ]
+        }
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              29
+            ]
+          ],
+          "date-time": "2026-05-29T00:04:16Z",
+          "timestamp": 1780013056210,
+          "version": "3.53.1"
+        },
+        "reference-count": 0,
+        "publisher": "IOP Publishing",
+        "content-domain": {
+          "domain": []
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              16
+            ]
+          ]
+        },
+        "DOI": "10.1088/2515-7647/ae7491/v3/review1",
+        "type": "peer-review",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              28
+            ]
+          ],
+          "date-time": "2026-05-28T23:57:57Z",
+          "timestamp": 1780012677000
+        },
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Review for \"OptoChat: A large language model with retrieval augmented generation for optics\""
+        ],
+        "prefix": "10.1088",
+        "member": "266",
+        "review": {
+          "type": "referee-report",
+          "running-number": "PR4V3",
+          "revision-round": "3",
+          "stage": "pre-publication"
+        },
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              28
+            ]
+          ],
+          "date-time": "2026-05-28T23:57:57Z",
+          "timestamp": 1780012677000
+        },
+        "score": 45.89701,
+        "resource": {
+          "primary": {
+            "URL": "https://www.webofscience.com/api/gateway/wos/peer-review/10.1088/2515-7647/AE7491"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              16
+            ]
+          ]
+        },
+        "references-count": 0,
+        "URL": "https://doi.org/10.1088/2515-7647/ae7491/v3/review1",
+        "relation": {
+          "is-review-of": [
+            {
+              "id-type": "doi",
+              "id": "10.1088/2515-7647/AE7491",
+              "asserted-by": "subject"
+            }
+          ]
+        },
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              16
+            ]
+          ]
+        }
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              29
+            ]
+          ],
+          "date-time": "2026-05-29T00:04:16Z",
+          "timestamp": 1780013056211,
+          "version": "3.53.1"
+        },
+        "reference-count": 0,
+        "publisher": "IOP Publishing",
+        "content-domain": {
+          "domain": []
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              12
+            ]
+          ]
+        },
+        "DOI": "10.1088/2515-7647/ae7491/v2/review1",
+        "type": "peer-review",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              28
+            ]
+          ],
+          "date-time": "2026-05-28T23:57:57Z",
+          "timestamp": 1780012677000
+        },
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Review for \"OptoChat: A large language model with retrieval augmented generation for optics\""
+        ],
+        "prefix": "10.1088",
+        "member": "266",
+        "review": {
+          "type": "referee-report",
+          "running-number": "PR3V2",
+          "revision-round": "2",
+          "stage": "pre-publication"
+        },
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              28
+            ]
+          ],
+          "date-time": "2026-05-28T23:57:58Z",
+          "timestamp": 1780012678000
+        },
+        "score": 45.875168,
+        "resource": {
+          "primary": {
+            "URL": "https://www.webofscience.com/api/gateway/wos/peer-review/10.1088/2515-7647/AE7491"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              12
+            ]
+          ]
+        },
+        "references-count": 0,
+        "URL": "https://doi.org/10.1088/2515-7647/ae7491/v2/review1",
+        "relation": {
+          "is-review-of": [
+            {
+              "id-type": "doi",
+              "id": "10.1088/2515-7647/AE7491",
+              "asserted-by": "subject"
+            }
+          ]
+        },
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              12
+            ]
+          ]
+        }
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              14
+            ]
+          ],
+          "date-time": "2026-05-14T05:12:25Z",
+          "timestamp": 1778735545843,
+          "version": "3.51.4"
+        },
+        "reference-count": 0,
+        "publisher": "SCITEPRESS - Science and Technology Publications",
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "DOI": "10.5220/0014492100004052",
+        "type": "proceedings-article",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              16
+            ]
+          ],
+          "date-time": "2026-03-16T11:01:13Z",
+          "timestamp": 1773658873000
+        },
+        "page": "4795-4802",
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Rethinking Retrieval: From Traditional Retrieval Augmented Generation to Agentic and Non-Vector Reasoning Systems in the Financial Domain for Large Language Models"
+        ],
+        "prefix": "10.5220",
+        "author": [
+          {
+            "given": "Elias",
+            "family": "Lumer",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "PricewaterhouseCoopers, U.S.A."
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Matt",
+            "family": "Melich",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "PricewaterhouseCoopers, U.S.A."
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Olivia",
+            "family": "Zino",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "PricewaterhouseCoopers, U.S.A."
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Elena",
+            "family": "Kim",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "PricewaterhouseCoopers, U.S.A."
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Sara",
+            "family": "Dieter",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "PricewaterhouseCoopers, U.S.A."
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Max",
+            "family": "Harberg",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "PricewaterhouseCoopers, U.S.A."
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Pradeep",
+            "family": "Basavaraju",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "PricewaterhouseCoopers, U.S.A."
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Vamse",
+            "family": "Subbiah",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "PricewaterhouseCoopers, U.S.A."
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "James",
+            "family": "Burke",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "PricewaterhouseCoopers, U.S.A."
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Roberto",
+            "family": "Hernandez",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "PricewaterhouseCoopers, U.S.A."
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "3171",
+        "event": {
+          "name": "18th International Conference on Agents and Artificial Intelligence",
+          "location": "Marbella, Spain",
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                3,
+                5
+              ]
+            ]
+          },
+          "end": {
+            "date-parts": [
+              [
+                2026,
+                3,
+                8
+              ]
+            ]
+          }
+        },
+        "container-title": [
+          "Proceedings of the 18th International Conference on Agents and Artificial Intelligence"
+        ],
+        "original-title": [
+          "Rethinking Retrieval: From Traditional Retrieval Augmented Generation to Agentic and Non-Vector Reasoning Systems in the Financial Domain for Large Language Models"
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              14
+            ]
+          ],
+          "date-time": "2026-05-14T04:50:15Z",
+          "timestamp": 1778734215000
+        },
+        "score": 45.45579,
+        "resource": {
+          "primary": {
+            "URL": "https://www.scitepress.org/DigitalLibrary/Link.aspx?doi=10.5220/0014492100004052"
+          }
+        },
+        "subtitle": [
+          ""
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "references-count": 0,
+        "URL": "https://doi.org/10.5220/0014492100004052",
+        "published": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        }
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              29
+            ]
+          ],
+          "date-time": "2026-05-29T00:04:19Z",
+          "timestamp": 1780013059820,
+          "version": "3.53.1"
+        },
+        "reference-count": 0,
+        "publisher": "IOP Publishing",
+        "content-domain": {
+          "domain": []
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              14
+            ]
+          ]
+        },
+        "DOI": "10.1088/2515-7647/ae7491/v2/decision1",
+        "type": "peer-review",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              28
+            ]
+          ],
+          "date-time": "2026-05-28T23:57:57Z",
+          "timestamp": 1780012677000
+        },
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Decision letter for \"OptoChat: A large language model with retrieval augmented generation for optics\""
+        ],
+        "prefix": "10.1088",
+        "member": "266",
+        "review": {
+          "type": "editor-report",
+          "running-number": "E1V2",
+          "revision-round": "2",
+          "stage": "pre-publication"
+        },
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              28
+            ]
+          ],
+          "date-time": "2026-05-28T23:57:57Z",
+          "timestamp": 1780012677000
+        },
+        "score": 43.95243,
+        "resource": {
+          "primary": {
+            "URL": "https://www.webofscience.com/api/gateway/wos/peer-review/10.1088/2515-7647/AE7491"
+          }
+        },
+        "editor": [
+          {
+            "family": "Joe Bannister",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "editor"
+              }
+            ]
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              14
+            ]
+          ]
+        },
+        "references-count": 0,
+        "URL": "https://doi.org/10.1088/2515-7647/ae7491/v2/decision1",
+        "relation": {
+          "is-review-of": [
+            {
+              "id-type": "doi",
+              "id": "10.1088/2515-7647/AE7491",
+              "asserted-by": "subject"
+            }
+          ]
+        },
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              14
+            ]
+          ]
+        }
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              29
+            ]
+          ],
+          "date-time": "2026-05-29T00:04:13Z",
+          "timestamp": 1780013053621,
+          "version": "3.53.1"
+        },
+        "reference-count": 0,
+        "publisher": "IOP Publishing",
+        "content-domain": {
+          "domain": []
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              12
+            ]
+          ]
+        },
+        "DOI": "10.1088/2515-7647/ae7491/v1/decision1",
+        "type": "peer-review",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              28
+            ]
+          ],
+          "date-time": "2026-05-28T23:57:57Z",
+          "timestamp": 1780012677000
+        },
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Decision letter for \"OptoChat: A large language model with retrieval augmented generation for optics\""
+        ],
+        "prefix": "10.1088",
+        "member": "266",
+        "review": {
+          "type": "editor-report",
+          "running-number": "E1V1",
+          "revision-round": "1",
+          "stage": "pre-publication"
+        },
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              28
+            ]
+          ],
+          "date-time": "2026-05-28T23:57:58Z",
+          "timestamp": 1780012678000
+        },
+        "score": 43.92404,
+        "resource": {
+          "primary": {
+            "URL": "https://www.webofscience.com/api/gateway/wos/peer-review/10.1088/2515-7647/AE7491"
+          }
+        },
+        "editor": [
+          {
+            "family": "Joe Bannister",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "editor"
+              }
+            ]
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              12
+            ]
+          ]
+        },
+        "references-count": 0,
+        "URL": "https://doi.org/10.1088/2515-7647/ae7491/v1/decision1",
+        "relation": {
+          "is-review-of": [
+            {
+              "id-type": "doi",
+              "id": "10.1088/2515-7647/AE7491",
+              "asserted-by": "subject"
+            }
+          ]
+        },
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              12
+            ]
+          ]
+        }
+      },
+      {
+        "institution": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/0440c3437",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              },
+              {
+                "id": "https://www.isni.org/0000000406479411",
+                "id-type": "ISNI",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "National Institute of Standards and Technology",
+            "department": [
+              "Information Technology Laboratory"
+            ]
+          }
+        ],
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              12
+            ]
+          ],
+          "date-time": "2026-05-12T15:12:22Z",
+          "timestamp": 1778598742002,
+          "version": "3.51.4"
+        },
+        "publisher-location": "Gaithersburg, MD",
+        "reference-count": 0,
+        "publisher": "National Institute of Standards and Technology",
+        "funder": [
+          {
+            "DOI": "10.13039/100007764",
+            "name": "Information Technology Laboratory",
+            "doi-asserted-by": "publisher",
+            "id": [
+              {
+                "id": "10.13039/100007764",
+                "id-type": "DOI",
+                "asserted-by": "publisher"
+              }
+            ]
+          }
+        ],
+        "content-domain": {
+          "domain": [
+            "nvlpubs.nist.gov"
+          ],
+          "crossmark-restriction": false
+        },
+        "abstract": "<jats:p/>",
+        "DOI": "10.6028/nist.ir.8579a",
+        "type": "report",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              12
+            ]
+          ],
+          "date-time": "2026-05-12T14:44:25Z",
+          "timestamp": 1778597065000
+        },
+        "update-policy": "https://doi.org/10.6028/nist-techpubs.crossmark-policy",
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Mitigating Threats to Large Language Model and Retrieval-Augmented Generation Systems"
+        ],
+        "prefix": "10.6028",
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-2815-5448",
+            "authenticated-orcid": false,
+            "given": "Megas",
+            "family": "Katerina",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "id": [
+                  {
+                    "id": "https://ror.org/05xpvk416",
+                    "id-type": "ROR",
+                    "asserted-by": "publisher"
+                  },
+                  {
+                    "id": "https://www.isni.org/000000012158463X",
+                    "id-type": "ISNI",
+                    "asserted-by": "publisher"
+                  }
+                ],
+                "name": "National Institute of Standards and Technology"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "4068",
+        "published-online": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              12
+            ]
+          ],
+          "date-time": "2026-05-12T14:44:25Z",
+          "timestamp": 1778597065000
+        },
+        "score": 43.87919,
+        "resource": {
+          "primary": {
+            "URL": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8579A.pdf"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "references-count": 0,
+        "URL": "https://doi.org/10.6028/nist.ir.8579a",
+        "published": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "assertion": [
+          {
+            "value": "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications",
+            "URL": "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications",
+            "order": 0,
+            "name": "licensing",
+            "label": "Licensing Information",
+            "group": {
+              "name": "copyright_licensing",
+              "label": "Copyright, Fair Use, and Licensing"
+            }
+          }
+        ]
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              29
+            ]
+          ],
+          "date-time": "2026-05-29T00:04:16Z",
+          "timestamp": 1780013056188,
+          "version": "3.53.1"
+        },
+        "reference-count": 0,
+        "publisher": "IOP Publishing",
+        "content-domain": {
+          "domain": []
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              27
+            ]
+          ]
+        },
+        "DOI": "10.1088/2515-7647/ae7491/v3/decision1",
+        "type": "peer-review",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              28
+            ]
+          ],
+          "date-time": "2026-05-28T23:57:57Z",
+          "timestamp": 1780012677000
+        },
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Decision letter for \"OptoChat: A large language model with retrieval augmented generation for optics\""
+        ],
+        "prefix": "10.1088",
+        "member": "266",
+        "review": {
+          "type": "editor-report",
+          "running-number": "E1V3",
+          "revision-round": "3",
+          "stage": "pre-publication"
+        },
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              28
+            ]
+          ],
+          "date-time": "2026-05-28T23:57:57Z",
+          "timestamp": 1780012677000
+        },
+        "score": 43.852997,
+        "resource": {
+          "primary": {
+            "URL": "https://www.webofscience.com/api/gateway/wos/peer-review/10.1088/2515-7647/AE7491"
+          }
+        },
+        "editor": [
+          {
+            "family": "Joe Bannister",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "editor"
+              }
+            ]
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              27
+            ]
+          ]
+        },
+        "references-count": 0,
+        "URL": "https://doi.org/10.1088/2515-7647/ae7491/v3/decision1",
+        "relation": {
+          "is-review-of": [
+            {
+              "id-type": "doi",
+              "id": "10.1088/2515-7647/AE7491",
+              "asserted-by": "subject"
+            }
+          ]
+        },
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              27
+            ]
+          ]
+        }
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              14
+            ]
+          ],
+          "date-time": "2026-05-14T04:13:18Z",
+          "timestamp": 1778731998833,
+          "version": "3.51.4"
+        },
+        "reference-count": 0,
+        "publisher": "SCITEPRESS - Science and Technology Publications",
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "DOI": "10.5220/0014479300004052",
+        "type": "proceedings-article",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              16
+            ]
+          ],
+          "date-time": "2026-03-16T06:47:00Z",
+          "timestamp": 1773643620000
+        },
+        "page": "4619-4626",
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Comparison of Text-Based and Image-Based Retrieval in Modern Multimodal Retrieval Augmented Generation Large Language Model Systems"
+        ],
+        "prefix": "10.5220",
+        "author": [
+          {
+            "given": "Elias",
+            "family": "Lumer",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "PricewaterhouseCoopers, U.S.A."
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Alex",
+            "family": "Cardenas",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "PricewaterhouseCoopers, U.S.A."
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Matt",
+            "family": "Melich",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "PricewaterhouseCoopers, U.S.A."
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Myles",
+            "family": "Mason",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "PricewaterhouseCoopers, U.S.A."
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Sara",
+            "family": "Dieter",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "PricewaterhouseCoopers, U.S.A."
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Vamse",
+            "family": "Subbiah",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "PricewaterhouseCoopers, U.S.A."
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Pradeep",
+            "family": "Basavaraju",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "PricewaterhouseCoopers, U.S.A."
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Roberto",
+            "family": "Hernandez",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "PricewaterhouseCoopers, U.S.A."
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "3171",
+        "event": {
+          "name": "18th International Conference on Agents and Artificial Intelligence",
+          "location": "Marbella, Spain",
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                3,
+                5
+              ]
+            ]
+          },
+          "end": {
+            "date-parts": [
+              [
+                2026,
+                3,
+                8
+              ]
+            ]
+          }
+        },
+        "container-title": [
+          "Proceedings of the 18th International Conference on Agents and Artificial Intelligence"
+        ],
+        "original-title": [
+          "Comparison of Text-Based and Image-Based Retrieval in Modern Multimodal Retrieval Augmented Generation Large Language Model Systems"
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              14
+            ]
+          ],
+          "date-time": "2026-05-14T03:43:49Z",
+          "timestamp": 1778730229000
+        },
+        "score": 41.51113,
+        "resource": {
+          "primary": {
+            "URL": "https://www.scitepress.org/DigitalLibrary/Link.aspx?doi=10.5220/0014479300004052"
+          }
+        },
+        "subtitle": [
+          ""
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "references-count": 0,
+        "URL": "https://doi.org/10.5220/0014479300004052",
+        "published": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        }
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              3
+            ]
+          ],
+          "date-time": "2026-02-03T10:52:52Z",
+          "timestamp": 1770115972352,
+          "version": "3.49.0"
+        },
+        "reference-count": 0,
+        "publisher": "Universitas Muhammadiyah Bengkulu",
+        "issue": "1",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2025,
+                  12,
+                  30
+                ]
+              ],
+              "date-time": "2025-12-30T00:00:00Z",
+              "timestamp": 1767052800000
+            },
+            "content-version": "unspecified",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+          }
+        ],
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "short-container-title": [
+          "JSAI"
+        ],
+        "abstract": "<jats:p>Layanan administrasi kependudukan di Kabupaten Kepulauan Anambas menghadapi tantangan besar terkait keterbatasan akses informasi yang disebabkan oleh kondisi geografis. Informasi layanan pada website resmi Disdukcapil yang bersifat pasif seringkali menyulitkan masyarakat untuk memperoleh jawaban yang cepat dan relevan. Kondisi ini berakibat pada penumpukan antrean layanan dan berpotensi menurunkan kepuasan publik. Sebagai solusi, sebuah aplikasi chatbot cerdas berbasis Large Language Model (LLM) dengan pendekatan Retrieval-Augmented Generation (RAG) telah dikembangkan. Metode ini secara efektif menggabungkan kemampuan pencarian informasi presisi dari basis data dokumen dengan kemampuan LLM dalam memahami bahasa alami untuk menghasilkan jawaban kontekstual. Proses pengembangan sistem ini dilakukan menggunakan framework LangChain, vector store ChromaDB, dan diintegrasikan ke antarmuka web sebagai frontend. Informasi layanan resmi Disdukcapil diproses melalui tahapan chunking, embedding, hingga pembuatan pipeline RAG. Hasil penelitian menunjukkan bahwa chatbot mampu merespons pertanyaan layanan kependudukan secara akurat dan efisien. Berdasarkan evaluasi menggunakan metrik BERTScore, sistem memperoleh rata-rata skor Precision sebesar 98,5%, Recall sebesar 99,1%, dan F1-Score sebesar 98,8%. Sistem ini dapat diakses dari mana saja, sangat membantu masyarakat di wilayah terpencil, dan menjadi prototipe awal yang potensial untuk mendukung digitalisasi pelayanan publik di daerah kepulauan.</jats:p>",
+        "DOI": "10.36085/jsai.v9i1.9632",
+        "type": "journal-article",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              3
+            ]
+          ],
+          "date-time": "2026-02-03T01:26:33Z",
+          "timestamp": 1770081993000
+        },
+        "page": "10-18",
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Metode Retrieval-Augmented Generation dalam Pengembangan Chatbot Large Language Model pada Service Informasi Publik Disdukcapil Anambas",
+          "Retrieval-Augmented Generation Method in the Development of Large Language Model Chatbots for the Anambas Civil Registry Public Information Service"
+        ],
+        "prefix": "10.36085",
+        "volume": "9",
+        "author": [
+          {
+            "family": "Muhammad Habsyi Mubarak",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Joko",
+            "family": "Sutopo",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "21919",
+        "published-online": {
+          "date-parts": [
+            [
+              2025,
+              12,
+              30
+            ]
+          ]
+        },
+        "container-title": [
+          "JSAI (Journal Scientific and Applied Informatics)"
+        ],
+        "link": [
+          {
+            "URL": "https://jurnal.umb.ac.id/index.php/JSAI/article/download/9632/5621",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://jurnal.umb.ac.id/index.php/JSAI/article/download/9632/5621",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              3
+            ]
+          ],
+          "date-time": "2026-02-03T01:26:47Z",
+          "timestamp": 1770082007000
+        },
+        "score": 41.053272,
+        "resource": {
+          "primary": {
+            "URL": "https://jurnal.umb.ac.id/index.php/JSAI/article/view/9632"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2025,
+              12,
+              30
+            ]
+          ]
+        },
+        "references-count": 0,
+        "journal-issue": {
+          "issue": "1",
+          "published-online": {
+            "date-parts": [
+              [
+                2025,
+                12,
+                30
+              ]
+            ]
+          }
+        },
+        "URL": "https://doi.org/10.36085/jsai.v9i1.9632",
+        "ISSN": [
+          "2614-3054",
+          "2614-3062"
+        ],
+        "issn-type": [
+          {
+            "value": "2614-3054",
+            "type": "electronic"
+          },
+          {
+            "value": "2614-3062",
+            "type": "print"
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              12,
+              30
+            ]
+          ]
+        }
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              3
+            ]
+          ],
+          "date-time": "2026-06-03T23:11:32Z",
+          "timestamp": 1780528292386,
+          "version": "3.54.1"
+        },
+        "posted": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              5
+            ]
+          ]
+        },
+        "reference-count": 0,
+        "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  3,
+                  5
+                ]
+              ],
+              "date-time": "2026-03-05T00:00:00Z",
+              "timestamp": 1772668800000
+            },
+            "content-version": "unspecified",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        ],
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "DOI": "10.36227/techrxiv.177272838.89432844/v1",
+        "type": "posted-content",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              5
+            ]
+          ],
+          "date-time": "2026-03-05T16:33:10Z",
+          "timestamp": 1772728390000
+        },
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "A Survey of (Deep RAG) Deep Retrieval Augmented Generation and Reasoning in Large Language Models"
+        ],
+        "prefix": "10.36227",
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-3758-4041",
+            "authenticated-orcid": false,
+            "given": "Lihui",
+            "family": "Liu",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Wayne State University"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "member": "263",
+        "link": [
+          {
+            "URL": "https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.177272838.89432844/v1",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              3
+            ]
+          ],
+          "date-time": "2026-06-03T22:48:07Z",
+          "timestamp": 1780526887000
+        },
+        "score": 38.219505,
+        "resource": {
+          "primary": {
+            "URL": "https://www.techrxiv.org/doi/full/10.36227/techrxiv.177272838.89432844/v1"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              5
+            ]
+          ]
+        },
+        "references-count": 0,
+        "URL": "https://doi.org/10.36227/techrxiv.177272838.89432844/v1",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              5
+            ]
+          ]
+        },
+        "subtype": "preprint"
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              7
+            ]
+          ],
+          "date-time": "2026-04-07T01:10:17Z",
+          "timestamp": 1775524217040,
+          "version": "3.50.1"
+        },
+        "posted": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              6
+            ]
+          ]
+        },
+        "group-title": "Computer Science and Mathematics",
+        "reference-count": 0,
+        "publisher": "MDPI AG",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  4,
+                  6
+                ]
+              ],
+              "date-time": "2026-04-06T00:00:00Z",
+              "timestamp": 1775433600000
+            },
+            "content-version": "unspecified",
+            "delay-in-days": 0,
+            "URL": "http://creativecommons.org/licenses/by/4.0"
+          }
+        ],
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "accepted": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              3
+            ]
+          ]
+        },
+        "abstract": "<jats:p>This study investigates a method that integrates retrieval-augmented mechanisms into large language model agents for scientific literature review generation. The approach addresses the limitations of traditional review models that rely on parametric knowledge with insufficient timeliness and limited coverage. Incorporating external document retrieval and dynamic information fusion into the generation process enhances the accuracy and completeness of the output. The overall framework consists of query encoding, semantic retrieval, document filtering, knowledge fusion, language modeling, task planning, memory storage, and reinforcement optimization, forming a closed loop of retrieval, understanding, and generation. Relevant document fragments are first retrieved through semantic vector search to ensure comprehensive and reliable information sources. These external representations are then integrated with the internal embeddings of the language model through weighted fusion, which preserves fluency while maintaining factual grounding. The task planning module constrains logical flow and text structure, and reinforcement learning optimization further improves relevance and consistency. Comparative experiments on large-scale scientific literature datasets demonstrate that the method outperforms existing approaches on ROUGE, BLEU, METEOR, and diversity metrics, validating its effectiveness and practicality. The findings show that combining retrieval augmentation with agent architectures can significantly improve coverage, accuracy, and language quality in review generation, providing a feasible solution for knowledge organization in complex literature environments.</jats:p>",
+        "DOI": "10.20944/preprints202604.0339.v1",
+        "type": "posted-content",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              7
+            ]
+          ],
+          "date-time": "2026-04-07T00:32:22Z",
+          "timestamp": 1775521942000
+        },
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Retrieval-Augmented Large Language Model Agents for Automated Scientific Literature Review Generation"
+        ],
+        "prefix": "10.20944",
+        "author": [
+          {
+            "given": "Ruotong",
+            "family": "Wang",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Nyutian",
+            "family": "Long",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Shunqi",
+            "family": "Liu",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Yuxi",
+            "family": "Wang",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Zhen",
+            "family": "Qi",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Huajun",
+            "family": "Zhang",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "1968",
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              7
+            ]
+          ],
+          "date-time": "2026-04-07T00:32:52Z",
+          "timestamp": 1775521972000
+        },
+        "score": 37.610806,
+        "resource": {
+          "primary": {
+            "URL": "https://www.preprints.org/manuscript/202604.0339/v1"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              6
+            ]
+          ]
+        },
+        "references-count": 0,
+        "URL": "https://doi.org/10.20944/preprints202604.0339.v1",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              6
+            ]
+          ]
+        },
+        "subtype": "preprint"
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              20
+            ]
+          ],
+          "date-time": "2026-05-20T14:08:16Z",
+          "timestamp": 1779286096732,
+          "version": "3.51.4"
+        },
+        "posted": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "group-title": "SSRN",
+        "reference-count": 0,
+        "publisher": "Elsevier BV",
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "abstract": "<jats:p>An AI-powered smart advisory system for Precision Agriculture leveraging Large Language Models and Retrieval-Augmented Generation is presented in this paper. The proposed framework generates personalized, contextual, and explainable agricultural recommendations based on farmers' queries as well as soil characteristics, weather conditions, crop information and agricultural domain-specific knowledge. A retrieval augmented generation approach is employed to gather the relevant agricultural information prior to generating advisory responses, thus preventing any hallucinations or out-of-date recommendations. Publicly available agricultural datasets have been used in this study such as crop recommendation dataset which contains soil and environment parameters, NASA POWER weather data, and information about plant diseases in the PlantVillage dataset. The effectiveness of the proposed RAG-Large Language Model based system is compared to a simple Large Language Model advisory system and to the rule-based recommendation systems in terms of accuracy, relevance of advice provided, precision of retrieval, explainability of the advice provided, and response latency.</jats:p>",
+        "DOI": "10.2139/ssrn.6761739",
+        "type": "posted-content",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              20
+            ]
+          ],
+          "date-time": "2026-05-20T13:23:30Z",
+          "timestamp": 1779283410000
+        },
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "AI-Powered Smart Advisory System for Precision Agriculture Using Large Language Models and Retrieval-Augmented Generation"
+        ],
+        "prefix": "10.2139",
+        "author": [
+          {
+            "given": "Jahnavi",
+            "family": "Bellapukonda",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "78",
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              20
+            ]
+          ],
+          "date-time": "2026-05-20T13:23:30Z",
+          "timestamp": 1779283410000
+        },
+        "score": 37.249416,
+        "resource": {
+          "primary": {
+            "URL": "https://www.ssrn.com/abstract=6761739"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "references-count": 0,
+        "URL": "https://doi.org/10.2139/ssrn.6761739",
+        "published": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "subtype": "preprint"
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              13
+            ]
+          ],
+          "date-time": "2026-03-13T07:40:39Z",
+          "timestamp": 1773387639376,
+          "version": "3.50.1"
+        },
+        "posted": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "group-title": "SSRN",
+        "reference-count": 0,
+        "publisher": "Elsevier BV",
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "abstract": "<jats:p>The introduction of Agentic Retrieval-Augmented Generation Technology is a breakthrough in the field of Medical Artificial Intelligence, allowing autonomous agents to coordinate complex clinical workflows, integrate evidence into the patient\u2019s care cycle, and supply decision-making support to health care professionals and patients. In this manuscript, we will offer a comprehensive analysis of the architectures of Agentic RAG technology and its numerous applications and approaches within healthcare. More specifically, we will systematically evaluate the various types of multi-agentic systems that may be employed for specific professional and clinical tasks, such as diagnostic reasoning, medical question answering, report generation, drug discovery, and optimizing overall healthcare delivery. Aspects of the technical architecture that will be addressed in this review are the integration of knowledge graphs to represent knowledge, multi-modal reasoning capabilities, mechanisms to support adherence to clinical guidelines, and creation of interpretable decision-making frameworks. In addition to these key technological developments, the author will also address a variety\u00a0of challenges encountered when developing agentic RAG systems, including clinical validation, collaboration between health care providers and AI, ethical issues, and deploying agentic RAG technology in health care settings that have limited resources. Lastly, this review provides an overarching conceptual framework for understanding how agentic RAG technology can assist in supporting physicians, nursing staff, health care personnel, and patients with a variety of tasks across multiple disciplines, while also supporting many of the key safety, privacy, and responsible considerations related to AI in health care. This review identifies architecturally based patterns in medical agentic systems.</jats:p>",
+        "DOI": "10.2139/ssrn.6386988",
+        "type": "posted-content",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              13
+            ]
+          ],
+          "date-time": "2026-03-13T03:48:02Z",
+          "timestamp": 1773373682000
+        },
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Agentic Retrieval-Augmented Generation Systems for Medical Decision Support: A Comprehensive Survey"
+        ],
+        "prefix": "10.2139",
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0009-0003-6116-1393",
+            "authenticated-orcid": true,
+            "given": "Venkitesh  S.",
+            "family": "Anand",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Akhil",
+            "family": "V. V.",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "78",
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              13
+            ]
+          ],
+          "date-time": "2026-03-13T03:48:02Z",
+          "timestamp": 1773373682000
+        },
+        "score": 37.206734,
+        "resource": {
+          "primary": {
+            "URL": "https://www.ssrn.com/abstract=6386988"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "references-count": 0,
+        "URL": "https://doi.org/10.2139/ssrn.6386988",
+        "published": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "subtype": "preprint"
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              23
+            ]
+          ],
+          "date-time": "2026-02-23T10:10:36Z",
+          "timestamp": 1771841436028,
+          "version": "3.50.1"
+        },
+        "publisher-location": "Singapore",
+        "reference-count": 46,
+        "publisher": "Springer Nature Singapore",
+        "isbn-type": [
+          {
+            "value": "9789819546312",
+            "type": "print"
+          },
+          {
+            "value": "9789819546329",
+            "type": "electronic"
+          }
+        ],
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  1,
+                  1
+                ]
+              ],
+              "date-time": "2026-01-01T00:00:00Z",
+              "timestamp": 1767225600000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  1,
+                  1
+                ]
+              ],
+              "date-time": "2026-01-01T00:00:00Z",
+              "timestamp": 1767225600000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+          }
+        ],
+        "content-domain": {
+          "domain": [
+            "link.springer.com"
+          ],
+          "crossmark-restriction": false
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "DOI": "10.1007/978-981-95-4632-9_4",
+        "type": "book-chapter",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              23
+            ]
+          ],
+          "date-time": "2026-02-23T09:17:23Z",
+          "timestamp": 1771838243000
+        },
+        "page": "95-111",
+        "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Retrieval-Augmented Generation"
+        ],
+        "prefix": "10.1007",
+        "author": [
+          {
+            "given": "Jingsong Shawn",
+            "family": "Yu",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Yazhi",
+            "family": "Yao",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "297",
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              24
+            ]
+          ]
+        },
+        "reference": [
+          {
+            "key": "4_CR1",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Alavi, M., Leidner, D., & Mousavi, R. (2024). Knowledge management perspective of generative artificial intelligence (GenAI). Alavi, Maryam, 1\u201312. https://doi.org/10.17705/1jais.00859",
+            "DOI": "10.17705/1jais.00859"
+          },
+          {
+            "issue": "6",
+            "key": "4_CR2",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1371/journal.pdig.0000877",
+            "volume": "4",
+            "author": "LM Amugongo",
+            "year": "2025",
+            "unstructured": "Amugongo, L. M., Mascheroni, P., Brooks, S., Doering, S., & Seidel, J. (2025). Retrieval augmented generation for large language models in healthcare: A systematic review. PLOS Digital Health, 4(6), Article e0000877. https://doi.org/10.1371/journal.pdig.0000877",
+            "journal-title": "PLOS Digital Health"
+          },
+          {
+            "key": "4_CR3",
+            "unstructured": "APXML. (2024). 5 Chunking techniques for retrieval-augmented generation. https://apxml.com/posts/rag-chunking-strategies-explained"
+          },
+          {
+            "key": "4_CR4",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Asai, A., Min, S., Zhong, Z., & Chen, D. (2023). Retrieval-based language models and applications. In Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 6: Tutorial Abstracts) (pp. 41\u201346). Toronto, Canada: Association for Computational Linguistics.",
+            "DOI": "10.18653/v1/2023.acl-tutorials.6"
+          },
+          {
+            "key": "4_CR6",
+            "unstructured": "Asai, A., Wu, Z., Wang, Y., Sil, A., & Hajishirzi, H. (2024). Self-RAG: Learning to retrieve, generate, and critique through self-reflection. https://par.nsf.gov/biblio/10539591"
+          },
+          {
+            "key": "4_CR7",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Awais, M., Naseer, M., Khan, S., Anwer, R. M., Cholakkal, H., Shah, M., & Khan, F. S. (2025). Foundation models defining a new era in vision: A survey and outlook. IEEE Transactions on Pattern Analysis and Machine Intelligence. https://doi.org/10.48550/arXiv.2307.13721",
+            "DOI": "10.48550/arXiv.2307.13721"
+          },
+          {
+            "key": "4_CR8",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Balaguer, A., Benara, V., Cunha, R. L. D. F., Hendry, T., Holstein, D., Marsman, J., & Chandra, R. (2024). RAG vs fine-tuning: Pipelines, tradeoffs, and a case study on agriculture. https://doi.org/10.48550/arXiv.2401.08406",
+            "DOI": "10.48550/arXiv.2401.08406"
+          },
+          {
+            "key": "4_CR9",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Bang, Y., Cahyawijaya, S., Lee, N., Dai, W., Su, D., Wilie, B., & Fung, P. (2023). A multitask, multilingual, multimodal evaluation of ChatGPT on reasoning, hallucination, and interactivity. https://doi.org/10.48550/arXiv.2302.04023",
+            "DOI": "10.48550/arXiv.2302.04023"
+          },
+          {
+            "key": "4_CR10",
+            "unstructured": "Bergum, J. K. (2025). The rise and fall of the vector database infrastructure category. LinkedIn. https://www.linkedin.com/pulse/2024-rise-fall-vector-database-infrastructure-category-bergum-dj8zf"
+          },
+          {
+            "key": "4_CR11",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Chang, C. C., Li, C. F., Lee, C. H., & Lee, H. S. (2025). Enhancing low-resource minority language translation with LLMs and retrieval-augmented generation for cultural nuances. https://doi.org/10.48550/arXiv.2505.10829",
+            "DOI": "10.48550/arXiv.2505.10829"
+          },
+          {
+            "key": "4_CR12",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/j.eswa.2019.112948",
+            "volume": "141",
+            "author": "X Chen",
+            "year": "2020",
+            "unstructured": "Chen, X., Jia, S., & Xiang, Y. (2020). A review: Knowledge reasoning over knowledge graph. Expert Systems with Applications, 141, Article 112948.\u00a0https://doi.org/10.1016/j.eswa.2019.112948",
+            "journal-title": "Expert Systems with Applications"
+          },
+          {
+            "key": "4_CR13",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Chen, J., Lin, H., Han, X., & Sun, L. (2024, March). Benchmarking large language models in retrieval-augmented generation. In Proceedings of the AAAI Conference on Artificial Intelligence (Vol. 38, No. 16, pp. 17754\u201317762). https://doi.org/10.48550/arXiv.2309.01431",
+            "DOI": "10.48550/arXiv.2309.01431"
+          },
+          {
+            "key": "4_CR14",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Cuzzocrea, A. (2025). Vector databases for modelling, managing and querying big scientific data: Models, issues, paradigms. In Proceedings of the 37th International Conference on Scalable Scientific Data Management (Article 24, p. 5). Association for Computing Machinery. https://doi.org/10.1145/3733723.3742469",
+            "DOI": "10.1145/3733723.3742469"
+          },
+          {
+            "key": "4_CR15",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Drori, I., & Te'eni, D. (2024). Human-in-the-loop AI reviewing: Feasibility, opportunities, and risks. Journal of the Association for Information Systems, 25(1), 98\u2013109. https://doi.org/10.17705/1jais.00867",
+            "DOI": "10.17705/1jais.00867"
+          },
+          {
+            "key": "4_CR16",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Du, M., Xu, B., Zhu, C., Wang, X., & Mao, Z. (2025). Deep research bench: A comprehensive benchmark for deep research agents. https://doi.org/10.48550/arXiv.2506.11763",
+            "DOI": "10.48550/arXiv.2506.11763"
+          },
+          {
+            "key": "4_CR17",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Gao, Y., Xiong, Y., Gao, X., Jia, K., Pan, J., Bi, Y., & Wang, H. (2023). Retrieval-augmented generation for large language models: A survey. https://doi.org/10.48550/arXiv.2312.10997",
+            "DOI": "10.48550/arXiv.2312.10997"
+          },
+          {
+            "key": "4_CR18",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Gao, Y., Xiong, Y., Wang, M., & Wang, H. (2024). Modular RAG: Transforming RAG systems into lego-like reconfigurable frameworks. https://doi.org/10.48550/arXiv.2407.21059",
+            "DOI": "10.48550/arXiv.2407.21059"
+          },
+          {
+            "key": "4_CR19",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Gao, Y., Xiong, Y., Zhong, Y., Bi, Y., Xue, M., & Wang, H. (2025). Synergizing RAG and reasoning: A systematic review. https://doi.org/10.48550/arXiv.2504.15909",
+            "DOI": "10.48550/arXiv.2504.15909"
+          },
+          {
+            "key": "4_CR20",
+            "unstructured": "Ghorbani, N. (2024). Enhancing corporate document management systems with AI: Leveraging embeddings and semantic search for efficient retrieval and chat-based assistance. Master\u2019s thesis, University of Padova, Italy."
+          },
+          {
+            "key": "4_CR21",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/j.iot.2023.101048",
+            "volume": "25",
+            "author": "O G\u00f3mez-Carmona",
+            "year": "2024",
+            "unstructured": "G\u00f3mez-Carmona, O., Casado-Mansilla, D., Lopez-de-Ipina, D., & Garc\u00eda-Zubia, J. (2024). Human-in-the-loop machine learning: Reconceptualizing the role of the user in interactive approaches. Internet of Things, 25, Article 101048. https://doi.org/10.1016/j.iot.2023.101048",
+            "journal-title": "Internet of Things"
+          },
+          {
+            "key": "4_CR22",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Gupta, S., Ranjan, R., & Singh, S. N. (2024). A comprehensive survey of retrieval-augmented generation (RAG): Evolution, current landscape and future directions. https://doi.org/10.48550/arXiv.2410.12837",
+            "DOI": "10.48550/arXiv.2410.12837"
+          },
+          {
+            "key": "4_CR23",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Hu, Y., Lei, Z., Zhang, Z., Pan, B., Ling, C., & Zhao, L. (2025, April). GRAG: Graph retrieval-augmented generation. In L. Chiruzzo, A. Ritter, & L. Wang (Eds.), Findings of the association for computational linguistics: NAACL 2025 (pp. 4145\u20134157). Association for Computational Linguistics. https://doi.org/10.18653/v1/2025.findings-naacl.232",
+            "DOI": "10.18653/v1/2025.findings-naacl.232"
+          },
+          {
+            "key": "4_CR24",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Huang, Y., Chen, Y., Zhang, H., Li, K., Fang, M., Yang, L., & Wang, J. (2025). Deep research agents: A systematic examination and roadmap. https://doi.org/10.48550/arXiv.2506.18096",
+            "DOI": "10.48550/arXiv.2506.18096"
+          },
+          {
+            "key": "4_CR25",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Ji, Z., Lee, N., Frieske, R., Yu, T., Su, D., Xu, Y., & Fung, P. (2023). Survey of hallucination in natural language generation. ACM Computing Surveys, 55(12), 1\u201338. https://doi.org/10.1145/3571730",
+            "DOI": "10.1145/3571730"
+          },
+          {
+            "key": "4_CR26",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Jiang, W., Subramanian, S., Graves, C., Alonso, G., Yazdanbakhsh, A., & Dadu, V. (2025, June). RAGO: Systematic performance optimization for retrieval-augmented generation serving. In Proceedings of the 52nd Annual International Symposium on Computer Architecture (pp. 974\u2013989). https://doi.org/10.48550/arXiv.2503.14649",
+            "DOI": "10.48550/arXiv.2503.14649"
+          },
+          {
+            "key": "4_CR27",
+            "doi-asserted-by": "publisher",
+            "first-page": "75735",
+            "DOI": "10.1109/ACCESS.2024.3401547",
+            "volume": "12",
+            "author": "S Kumar",
+            "year": "2024",
+            "unstructured": "Kumar, S., Datta, S., Singh, V., Datta, D., Kumar Singh, S., & Sharma, R. (2024). Applications, challenges, and future directions of human-in-the-loop learning. IEEE Access, 12, 75735\u201375760. https://doi.org/10.1109/ACCESS.2024.3401547",
+            "journal-title": "IEEE Access"
+          },
+          {
+            "key": "4_CR28",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Lewis, P., Perez, E., Piktus, A., Petroni, F., Karpukhin, V., Goyal, N., & Kiela, D. (2020). Retrieval-augmented generation for knowledge-intensive NLP tasks. Advances in Neural Information Processing Systems, 33, 9459\u20139474. https://doi.org/10.48550/arXiv.2005.11401",
+            "DOI": "10.48550/arXiv.2005.11401"
+          },
+          {
+            "key": "4_CR29",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Ma, X., Wang, L., Yang, N., Wei, F., & Lin, J. (2023). Fine-tuning LLaMA for multi-stage text retrieval. In Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval (pp. 2421\u20132425). https://doi.org/10.48550/arXiv.2310.08319",
+            "DOI": "10.48550/arXiv.2310.08319"
+          },
+          {
+            "key": "4_CR30",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Malali, N. (2025). The role of retrieval-augmented generation (RAG) in financial document processing: Automating compliance and reporting. International Journal of Management, 12(3), 26\u201346. https://doi.org/10.37745/ijmt.2013/vol12n32646",
+            "DOI": "10.37745/ijmt.2013/vol12n32646"
+          },
+          {
+            "key": "4_CR31",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Merola, C., & Singh, J. (2025). Reconstructing context: Evaluating advanced chunking strategies for retrieval-augmented generation. https://doi.org/10.48550/arXiv.2504.19754",
+            "DOI": "10.48550/arXiv.2504.19754"
+          },
+          {
+            "key": "4_CR32",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Mihajlovi\u0107, M. (2025). Multimodal retrieval-augmented generation in knowledge systems: A framework for enhanced semantic search and response accuracy. In Sinteza 2025-International Scientific Conference on Information Technology, Computer Science, and Data Science (pp. 544\u2013549). Singidunum University. https://doi.org/10.15308/Sinteza-2025-544-549",
+            "DOI": "10.15308/Sinteza-2025-544-549"
+          },
+          {
+            "key": "4_CR33",
+            "unstructured": "OpenAI. (2025). Introducing deep research. https://openai.com/index/introducing-deep-research/"
+          },
+          {
+            "key": "4_CR34",
+            "unstructured": "Pangeanic. (2024). The future of AI-enabled translation services. https://blog.pangeanic.com/the-future-of-ai-enabled-translation-services"
+          },
+          {
+            "key": "4_CR35",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Rackauckas, Z. (2024). RAG-fusion: A new take on retrieval-augmented generation. https://doi.org/10.48550/arXiv.2402.03367",
+            "DOI": "10.48550/arXiv.2402.03367"
+          },
+          {
+            "key": "4_CR36",
+            "unstructured": "RAGflow. (2024). The rise and evolution of RAG in 2024: A year in review. https://ragflow.io/blog/the-rise-and-evolution-of-rag-in-2024-a-year-in-review"
+          },
+          {
+            "issue": "2",
+            "key": "4_CR37",
+            "doi-asserted-by": "publisher",
+            "first-page": "711",
+            "DOI": "10.1007/s00146-024-01905-3",
+            "volume": "40",
+            "author": "N Ranade",
+            "year": "2025",
+            "unstructured": "Ranade, N., Saravia, M., & Johri, A. (2025). Using rhetorical strategies to design prompts: A human-in-the-loop approach to make AI useful. AI & Society, 40(2), 711\u2013732. https://doi.org/10.1007/s00146-024-01905-3",
+            "journal-title": "AI & Society"
+          },
+          {
+            "key": "4_CR38",
+            "unstructured": "Ren, M. (2005, March 20). \u57fa\u4e8e Dify + DeepSeek \u642d\u5efa\u4f01\u4e1a\u7ea7\u79c1\u6709\u5316\u77e5\u8bc6\u5e93\u4e0e\u667a\u80fd\u6587\u4ef6\u5ba1\u6838\u7cfb\u7edf [Building an enterprise-level private knowledge base and intelligent document auditing system with Dify and DeepSeek] [Technical report]. \u661f\u91ce\u4e91\u8054\u6280\u672f\u62a5\u544a. Retrieved 3 July 2025, https://www.zedyer.com/iot-knowledge/dify-deepseek-rag-file-ai-audit/"
+          },
+          {
+            "key": "4_CR39",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Salemi, A., & Zamani, H. (2024, July). Evaluating retrieval quality in retrieval-augmented generation. In Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval (pp. 2395\u20132400). https://doi.org/10.48550/arXiv.2404.13781",
+            "DOI": "10.48550/arXiv.2404.13781"
+          },
+          {
+            "key": "4_CR40",
+            "unstructured": "SEAtongue. (2025). How AI is transforming translation & localisation in 2025. SEAtongue. https://seatongue.com/blog/business/how-ai-is-transforming-translation-localisation-in-2025/"
+          },
+          {
+            "key": "4_CR41",
+            "unstructured": "Tarakad, N., Yu, P., Samdani, R., & Merrick, L. (2025). Long-context isn't all you need: Impact of retrieval and chunking on finance RAG. https://www.snowflake.com/en/engineering-blog/impact-retrieval-chunking-finance-rag/"
+          },
+          {
+            "key": "4_CR42",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Wu, S., Xiong, Y., Cui, Y., Wu, H., Chen, C., Yuan, Y., & Xue, C. J. (2024). Retrieval-augmented generation for natural language processing: A survey. https://doi.org/10.48550/arXiv.2407.13193",
+            "DOI": "10.48550/arXiv.2407.13193"
+          },
+          {
+            "key": "4_CR45",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Yuksel, K. A., Gunduz, A., Anees, A. B., & Sawaf, H. (2025). Efficient machine translation corpus generation: Integrating human-in-the-loop post-editing with large language models. https://doi.org/10.48550/arXiv.2502.12755",
+            "DOI": "10.48550/arXiv.2502.12755"
+          },
+          {
+            "key": "4_CR46",
+            "unstructured": "Zeff, M. (2025, April 18). OpenAI\u2019s new reasoning AI models hallucinate more. TechCrunch. https://techcrunch.com/2025/04/18/openais-new-reasoning-ai-models-hallucinate-more/"
+          },
+          {
+            "key": "4_CR47",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Zhao, P., Zhang, H., Yu, Q., Wang, Z., Geng, Y., Fu, F., & Cui, B. (2024). Retrieval-augmented generation for AI-generated content: A survey. https://doi.org/10.48550/arXiv.2402.19473",
+            "DOI": "10.48550/arXiv.2402.19473"
+          },
+          {
+            "key": "4_CR48",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Zheng, X., Weng, Z., Lyu, Y., Jiang, L., Xue, H., Ren, B., & Hu, X. (2025). Retrieval augmented generation and understanding in vision: A survey and new outlook. https://doi.org/10.48550/arXiv.2503.18016",
+            "DOI": "10.48550/arXiv.2503.18016"
+          },
+          {
+            "key": "4_CR49",
+            "doi-asserted-by": "publisher",
+            "unstructured": "Zheng, Y., Fu, D., Hu, X., Cai, X., Ye, L., Lu, P., & Liu, P. (2025). Deepresearcher: Scaling deep research via reinforcement learning in real-world environments. https://doi.org/10.48550/arXiv.2504.03160",
+            "DOI": "10.48550/arXiv.2504.03160"
+          }
+        ],
+        "container-title": [
+          "Intelligent Language Services"
+        ],
+        "language": "en",
+        "link": [
+          {
+            "URL": "https://link.springer.com/content/pdf/10.1007/978-981-95-4632-9_4",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              23
+            ]
+          ],
+          "date-time": "2026-02-23T09:17:34Z",
+          "timestamp": 1771838254000
+        },
+        "score": 37.089363,
+        "resource": {
+          "primary": {
+            "URL": "https://link.springer.com/10.1007/978-981-95-4632-9_4"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "ISBN": [
+          "9789819546312",
+          "9789819546329"
+        ],
+        "references-count": 46,
+        "URL": "https://doi.org/10.1007/978-981-95-4632-9_4",
+        "published": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "assertion": [
+          {
+            "value": "24 February 2026",
+            "order": 1,
+            "name": "first_online",
+            "label": "First Online",
+            "group": {
+              "name": "ChapterHistory",
+              "label": "Chapter History"
+            }
+          }
+        ]
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              10
+            ]
+          ],
+          "date-time": "2026-05-10T02:10:04Z",
+          "timestamp": 1778379004731,
+          "version": "3.51.4"
+        },
+        "posted": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "group-title": "SSRN",
+        "reference-count": 0,
+        "publisher": "Elsevier BV",
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "abstract": "<jats:p>Transportation infrastructure agencies rely on large, frequently updated specification documents to support materials acceptance, contract administration, and construction compliance. However, after the base specifications are published, agencies may issue official amendment bulletins that revise, replace, or remove selected subsections. Conventional large language model (LLM) systems with retrieval-augmented generation (RAG) can retrieve relevant base text, but may overlook these amendments, producing answers that appear correct while being contractually outdated. This study proposes DS-TID \u2014 Decision Support for Transportation Infrastructure Delivery \u2014 an amendment-aware RAG framework for LLM-based decision support in transportation construction specifications. DS-TID instantiates a Patch-Aware RAG architectural pattern in which a stable base specification index is augmented at retrieval time by a section-identifier-keyed amendment registry. When a retrieved base section is affected by an active bulletin, the corresponding amendment is deterministically injected into the LLM prompt as authoritative evidence, together with change-type and effective-date metadata. This design preserves the stability of the base index and avoids re-embedding the full corpus whenever new bulletins are issued. The framework also integrates hierarchy-preserving chunking, row-level table evidence units, adaptive dense\u2013lexical retrieval fusion, citation-constrained generation, and conservative abstention. We implement DS-TID using the Standard Specifications for Road and Bridge Construction, the Division Construction and Materials Material Procedures, and active Baseline Document Change (BDC) bulletins. On a 100-query expert-annotated benchmark, the system achieves 0.90 end-to-end accuracy and correctly abstains on all out-of-scope queries in the tested partition. On a 14-question practitioner-grade benchmark, it reaches 94% aggregate response-quality accuracy, with clear gains over baseline RAG systems and commercial-chatbot baselines. The results show that reliable LLM decision support for transportation infrastructure delivery requires not only semantic retrieval, but also up-to-date amendments, preserved document structure, and clear refusal to answer when the evidence is insufficient.</jats:p>",
+        "DOI": "10.2139/ssrn.6741395",
+        "type": "posted-content",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              10
+            ]
+          ],
+          "date-time": "2026-05-10T01:41:52Z",
+          "timestamp": 1778377312000
+        },
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Patch-Aware Retrieval-Augmented Generation for Large Language Model Decision Support in Transportation Infrastructure Delivery"
+        ],
+        "prefix": "10.2139",
+        "author": [
+          {
+            "given": "Dan",
+            "family": "Liu",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-8666-6900",
+            "authenticated-orcid": true,
+            "given": "Hao",
+            "family": "Wang",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-6431-8956",
+            "authenticated-orcid": true,
+            "given": "Hao  Frank",
+            "family": "Yang",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Maria",
+            "family": "Santo",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Bin",
+            "family": "Hu",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Giri",
+            "family": "Venkiteela",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "78",
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              10
+            ]
+          ],
+          "date-time": "2026-05-10T01:41:52Z",
+          "timestamp": 1778377312000
+        },
+        "score": 37.073612,
+        "resource": {
+          "primary": {
+            "URL": "https://www.ssrn.com/abstract=6741395"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "references-count": 0,
+        "URL": "https://doi.org/10.2139/ssrn.6741395",
+        "published": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "subtype": "preprint"
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              13
+            ]
+          ],
+          "date-time": "2026-05-13T03:17:59Z",
+          "timestamp": 1778642279068,
+          "version": "3.51.4"
+        },
+        "posted": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "group-title": "SSRN",
+        "reference-count": 181,
+        "publisher": "Elsevier BV",
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "abstract": "<jats:p>&lt;div&gt;\n This survey provides a comprehensive analysis of Agentic GraphRAG, an emerging paradigm that integrates Graph-based Retrieval-Augmented Generation (RAG) with Agentic RAG.&amp;nbsp;&lt;span&gt;While large language models know a lot, their knowledge is frozen at training time and they often suffer from hallucinations. RAG is the standard workaround: before the model answers, fetch relevant text from an external corpus and generate response based on the it. Two lines of work have pushed RAG in different directions: (1) GraphRAG changes what the model retrieves from: instead of a pile of text chunks indexed by similarity, it builds a knowledge graph of entities and their relations, summarizes densely connected regions, and retrieves over that. (2) Agentic RAG changes how retrieval happens: moving beyond one shot generation based on user query, an agent plans, acts, critiques its own work, keeps memory across steps, and then retrieves multiple times as needed. Recent work combines the two, with Karpathy's LLM Wiki as a salient example of non-tech-savvy solutions. The agent's planning, acting, critiquing, and remembering all operate over graph operations. The graph stops being a passive lookup table and becomes the space the agent moves through. This survey treats such combination as a research area in its own right. We organize recent primary papers on a 4x3 grid (four agent roles vs. three graph operations) grounded in a central observation: pure GraphRAG and standalone Agentic RAG each possess recurring failure modes, and the combination of the two paradigms can effectively mitigate these. The body of the survey covers seven method families that populate the grid: single-agent iterative traversal, self-evolving GraphRAG, RL-trained graph walkers, multi-agent graph systems, agentic graph construction, persistent graph memory, and hybrid structured\u2013unstructured retrieval. Three application areas ground the discussion: medicine, legal reasoning, and cyber threat intelligence. Furthermore, recent papers reach directly opposing conclusions about whether graphs are still needed once an agent is in the loop. We trace where the disagreement comes from, and discuss evaluation protocols that jointly score agent trajectories and retrievals, alongside the adversarial robustness of agent\u2013graph systems.&lt;/span&gt;\n&lt;/div&gt;</jats:p>",
+        "DOI": "10.2139/ssrn.6713979",
+        "type": "posted-content",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              12
+            ]
+          ],
+          "date-time": "2026-05-12T14:26:36Z",
+          "timestamp": 1778595996000
+        },
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "A Survey of Agentic GraphRAG: From Retrieval-augmented Generation to Graph-native Agents"
+        ],
+        "prefix": "10.2139",
+        "author": [
+          {
+            "given": "Zihan",
+            "family": "Chen",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Lei",
+            "family": "Zheng",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-1794-7367",
+            "authenticated-orcid": true,
+            "given": "Di",
+            "family": "Zhu",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "78",
+        "reference": [
+          {
+            "key": "ref1",
+            "author": "Achmad Anggawirya",
+            "year": "2026",
+            "journal-title": "Graphrag for engineering diagrams: Chatp&id enables llm interaction with p&ids"
+          },
+          {
+            "key": "ref2",
+            "article-title": "Self-rag: Learning to retrieve, generate, and critique through self-reflection",
+            "author": "Akari Asai",
+            "year": "2023",
+            "journal-title": "The Twelfth International Conference on Learning Representations"
+          },
+          {
+            "key": "ref3",
+            "author": "Aydin Ayanzadeh",
+            "year": "2025",
+            "journal-title": "Floorplan2guide: Llm-guided floorplan parsing for blv indoor navigation"
+          },
+          {
+            "key": "ref4",
+            "author": "Yuanchen Bei",
+            "year": "2025",
+            "journal-title": "Graphs meet ai agents: Taxonomy, progress, and future opportunities"
+          },
+          {
+            "key": "ref5",
+            "doi-asserted-by": "crossref",
+            "first-page": "17682",
+            "DOI": "10.1609/aaai.v38i16.29720",
+            "article-title": "Graph of thoughts: Solving elaborate problems with large language models",
+            "volume": "38",
+            "author": "Maciej Besta",
+            "year": "2024",
+            "journal-title": "Proceedings of the AAAI conference on artificial intelligence"
+          },
+          {
+            "key": "ref6",
+            "author": "Hoang-Loc Cao",
+            "year": "2026",
+            "journal-title": "Adaptive collaboration of arena-based argumentative llms for explainable and contestable legal reasoning"
+          },
+          {
+            "key": "ref7",
+            "author": "Koushik Chakraborty",
+            "year": "2026",
+            "journal-title": "Knowledge graph rag: Agentic crawling and graph construction in enterprise documents"
+          },
+          {
+            "key": "ref8",
+            "doi-asserted-by": "crossref",
+            "first-page": "2308",
+            "DOI": "10.1145/3774904.3792547",
+            "article-title": "Kepo: Knowledge evolution poison on graph-based retrieval-augmented generation",
+            "author": "Qizhi Chen",
+            "year": "2026",
+            "journal-title": "Proceedings of the ACM Web Conference 2026"
+          },
+          {
+            "key": "ref9",
+            "doi-asserted-by": "crossref",
+            "first-page": "30386",
+            "DOI": "10.1609/aaai.v40i36.40291",
+            "article-title": "Human cognition inspired rag with knowledge graph for complex problem solving",
+            "volume": "40",
+            "author": "Yao Cheng",
+            "year": "2026",
+            "journal-title": "Proceedings of the AAAI Conference on Artificial Intelligence"
+          },
+          {
+            "key": "ref10",
+            "author": "Prateek Chhikara",
+            "year": "2025",
+            "journal-title": "Mem0: Building productionready ai agents with scalable long-term memory"
+          },
+          {
+            "key": "ref11",
+            "author": "Yucheng Chu",
+            "year": "2026",
+            "journal-title": "From flat to structural: Enhancing automated short answer grading with graphrag"
+          },
+          {
+            "key": "ref12",
+            "author": "Junnan Dong",
+            "year": "2025",
+            "journal-title": "Youtu-graphrag: Vertically unified agents for graph retrieval-augmented complex reasoning"
+          },
+          {
+            "key": "ref13",
+            "author": "Darren Edge",
+            "year": "2024",
+            "journal-title": "From local to global: A graph rag approach to query-focused summarization"
+          },
+          {
+            "key": "ref14",
+            "author": "Dongzhe Fan",
+            "year": "2026",
+            "journal-title": "Do we still need graphrag? benchmarking rag and graphrag for agentic search systems"
+          },
+          {
+            "key": "ref15",
+            "author": "Pietro Ferrazzi",
+            "year": "2026",
+            "journal-title": "Is agentic rag worth it? an experimental comparison of rag approaches"
+          },
+          {
+            "key": "ref16",
+            "author": "Zhenbo Fu",
+            "year": "2026",
+            "journal-title": "Evorag: Making knowledge graph-based rag automatically evolve through feedback-driven backpropagation"
+          },
+          {
+            "key": "ref17",
+            "first-page": "6178",
+            "article-title": "Frag: A flexible modular framework for retrieval-augmented generation based on knowledge graphs",
+            "author": "Zengyi Gao",
+            "year": "2025",
+            "journal-title": "Findings of the Association for Computational Linguistics: ACL 2025"
+          },
+          {
+            "key": "ref18",
+            "article-title": "Framework documentation",
+            "author": "Llc Google",
+            "year": "2026",
+            "journal-title": "Agent development kit (ADK)"
+          },
+          {
+            "key": "ref19",
+            "volume": "2",
+            "author": "Zirui Guo",
+            "journal-title": "Simple and fast retrieval-augmented generation"
+          },
+          {
+            "key": "ref20",
+            "first-page": "59532",
+            "article-title": "Hipporag: Neurobiologically inspired long-term memory for large language models",
+            "volume": "37",
+            "author": "Yiheng Bernal J Guti\ufffdrrez",
+            "year": "2024",
+            "journal-title": "Advances in neural information processing systems"
+          },
+          {
+            "key": "ref21",
+            "author": "Jim\ufffdnez Bernal",
+            "year": "2025",
+            "journal-title": "From rag to memory: Nonparametric continual learning for large language models"
+          },
+          {
+            "key": "ref22",
+            "author": "Dzenan Hamzic",
+            "year": "2026",
+            "journal-title": "Beyond rag for cyber threat intelligence: A systematic evaluation of graph-based and agentic retrieval"
+          },
+          {
+            "key": "ref23",
+            "author": "Haoyu Han",
+            "year": "2024",
+            "journal-title": "Retrieval-augmented generation with graphs (graphrag)"
+          },
+          {
+            "key": "ref24",
+            "author": "Haoyu Han",
+            "year": "2025",
+            "journal-title": "Rag vs. graphrag: A systematic evaluation and key insights"
+          },
+          {
+            "key": "ref25",
+            "author": "Yanning Hou",
+            "year": "2026",
+            "journal-title": "Atomicrag: Atom-entity graphs for retrieval-augmented generation"
+          },
+          {
+            "key": "ref26",
+            "author": "Isabela Iacob",
+            "year": "2026",
+            "journal-title": "Kgirag: An iterative graphrag approach for responding sensemaking queries"
+          },
+          {
+            "key": "ref27",
+            "author": "Sazzadul Islam",
+            "year": "2026",
+            "journal-title": "Verigraphi: A multi-agent framework of hierarchical rtl generation for large hardware designs"
+          },
+          {
+            "key": "ref28",
+            "author": "Hamed Jelodar",
+            "year": "2026",
+            "journal-title": "Integrating graphs, large language models, and agents: Reasoning and retrieval"
+          },
+          {
+            "key": "ref29",
+            "doi-asserted-by": "crossref",
+            "first-page": "9237",
+            "DOI": "10.18653/v1/2023.emnlp-main.574",
+            "article-title": "Structgpt: A general framework for large language model to reason over structured data",
+            "author": "Jinhao Jiang",
+            "year": "2023",
+            "journal-title": "Proceedings of the 2023 conference on empirical methods in natural language processing"
+          },
+          {
+            "key": "ref30",
+            "author": "Zihao Jiang",
+            "year": "2026",
+            "journal-title": "Tkgthinker: Towards dynamic reasoning over temporal knowledge graphs via agentic reinforcement learning"
+          },
+          {
+            "key": "ref31",
+            "author": "Thokozile Khosa",
+            "year": "2026",
+            "journal-title": "Development and preliminary evaluation of a domain-specific large language model for tuberculosis care in south africa"
+          },
+          {
+            "key": "ref32",
+            "author": "Juhee Kim",
+            "year": "2026",
+            "journal-title": "The attack and defense landscape of agentic ai: A comprehensive survey"
+          },
+          {
+            "key": "ref33",
+            "author": "Inc Langchain",
+            "year": "2026",
+            "journal-title": "LangGraph: Agent orchestration for LangChain"
+          },
+          {
+            "key": "ref34",
+            "author": "Hang Kwun",
+            "year": "2026",
+            "journal-title": "Breaking the static graph: Context-aware traversal for robust retrieval-augmented generation"
+          },
+          {
+            "key": "ref35",
+            "author": "Jianmin Li",
+            "year": "2026",
+            "journal-title": "Tcm-diffrag: Personalized syndrome differentiation reasoning method for traditional chinese medicine based on knowledge graph and chain of thought"
+          },
+          {
+            "key": "ref36",
+            "author": "Jing Li",
+            "year": "2025",
+            "journal-title": "Agentic-kgr: Co-evolutionary knowledge graph construction through multi-agent reinforcement learning"
+          },
+          {
+            "key": "ref37",
+            "first-page": "1470",
+            "article-title": "Bootstrapping iterative retrieval-augmented generation with structured knowledge tracing",
+            "author": "Rui Li",
+            "year": "2025",
+            "journal-title": "Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V"
+          },
+          {
+            "key": "ref38",
+            "volume": "2",
+            "author": "Yangning Li",
+            "year": "2025",
+            "journal-title": "Towards agentic rag with deep reasoning: A survey of rag-reasoning systems in llms"
+          },
+          {
+            "key": "ref39",
+            "author": "Zhuoling Li",
+            "year": "2026",
+            "journal-title": "Xgrag: A graphnative framework for explaining kg-based retrieval-augmented generation"
+          },
+          {
+            "key": "ref40",
+            "author": "Jason Liang",
+            "year": "2026",
+            "journal-title": "Caesar: Deep agentic web exploration for creative answer synthesis"
+          },
+          {
+            "key": "ref41",
+            "author": "Jiacheng Liang",
+            "year": "2025",
+            "journal-title": "Graphrag under fire"
+          },
+          {
+            "key": "ref42",
+            "first-page": "1954",
+            "article-title": "Reasoning rag via system 1 or system 2: A survey on reasoning agentic retrieval-augmented generation for industry challenges",
+            "author": "Jintao Liang",
+            "year": "2025",
+            "journal-title": "Proceedings of the 14th International Joint Conference on Natural Language Processing and the 4th Conference of the Asia-Pacific Chapter"
+          },
+          {
+            "key": "ref43",
+            "first-page": "98",
+            "article-title": "Symagent: A neural-symbolic self-learning agent framework for complex reasoning over knowledge graphs",
+            "author": "Ben Liu",
+            "year": "2025",
+            "journal-title": "Proceedings of the ACM on Web Conference 2025"
+          },
+          {
+            "key": "ref44",
+            "author": "Jiate Liu",
+            "year": "2026",
+            "journal-title": "A2rag: Adaptive agentic graph retrieval for cost-aware and reliable reasoning"
+          },
+          {
+            "key": "ref45",
+            "article-title": "Framework documentation",
+            "author": "Inc Llamaindex",
+            "journal-title": "Data framework for LLM applications"
+          },
+          {
+            "key": "ref46",
+            "author": "Haoran Luo",
+            "year": "2025",
+            "journal-title": "Graph-r1: Towards agentic graphrag framework via end-toend reinforcement learning"
+          },
+          {
+            "key": "ref47",
+            "author": "Linhao Luo",
+            "year": "2023",
+            "journal-title": "Reasoning on graphs: Faithful and interpretable large language model reasoning"
+          },
+          {
+            "key": "ref48",
+            "author": "Shengjie Ma",
+            "year": "2024",
+            "journal-title": "Thinkon-graph 2.0: Deep and faithful large language model reasoning with knowledge-guided retrieval augmented generation"
+          },
+          {
+            "key": "ref49",
+            "author": "Sushant Mehta",
+            "year": "2026",
+            "journal-title": "Matrag: Multi-agent transparent retrieval-augmented generation for explainable recommendations"
+          },
+          {
+            "key": "ref50",
+            "article-title": "Vendor site",
+            "author": "Memgraph Ltd",
+            "journal-title": "-memory graph database for streaming data"
+          },
+          {
+            "key": "ref51",
+            "article-title": "Gaia: a benchmark for general ai assistants",
+            "author": "Gr\ufffdgoire Mialon",
+            "year": "2023",
+            "journal-title": "The Twelfth International Conference on Learning Representations"
+          },
+          {
+            "key": "ref52",
+            "author": "Saroj Mishra",
+            "year": "2026",
+            "journal-title": "Agentic retrieval-augmented generation (rag): Taxonomy, architectures, evaluation, and research directions"
+          },
+          {
+            "key": "ref53",
+            "author": "Yixuan Nan",
+            "year": "2026",
+            "journal-title": "Zheng Fang, Fang Fang, and Yanan Cao. Ea-agent: A structured multi-step reasoning agent for entity alignment"
+          },
+          {
+            "key": "ref54",
+            "article-title": "Vendor site",
+            "journal-title": "Neo4j graph database"
+          },
+          {
+            "issue": "2",
+            "key": "ref55",
+            "doi-asserted-by": "crossref",
+            "first-page": "1",
+            "DOI": "10.1145/3777378",
+            "article-title": "Graph retrieval-augmented generation: A survey",
+            "volume": "44",
+            "author": "Boci Peng",
+            "year": "2025",
+            "journal-title": "ACM Transactions on Information Systems"
+          },
+          {
+            "key": "ref56",
+            "first-page": "166",
+            "article-title": "Graph retrieval-augmented generation for large language models: A survey",
+            "author": "Tyler Thomas",
+            "year": "2024",
+            "journal-title": "2024 Conference on AI, science, engineering, and technology (AIxSET)"
+          },
+          {
+            "key": "ref57",
+            "author": "Inc Puppygraph",
+            "journal-title": "Zero-ETL graph analytics over relational data"
+          },
+          {
+            "key": "ref58",
+            "author": "Preston Rasmussen",
+            "year": "2025",
+            "journal-title": "Zep: a temporal knowledge graph architecture for agent memory"
+          },
+          {
+            "key": "ref59",
+            "first-page": "68539",
+            "article-title": "Toolformer: Language models can teach themselves to use tools",
+            "volume": "36",
+            "author": "Timo Schick",
+            "year": "2023",
+            "journal-title": "Advances in neural information processing systems"
+          },
+          {
+            "key": "ref60",
+            "first-page": "12049",
+            "article-title": "Gear: Graph-enhanced agent for retrieval-augmented generation",
+            "author": "Zhili Shen",
+            "year": "2025",
+            "journal-title": "Findings of the Association for Computational Linguistics: ACL 2025"
+          },
+          {
+            "key": "ref61",
+            "first-page": "8634",
+            "article-title": "Reflexion: Language agents with verbal reinforcement learning",
+            "volume": "36",
+            "author": "Noah Shinn",
+            "year": "2023",
+            "journal-title": "Advances in neural information processing systems"
+          },
+          {
+            "key": "ref62",
+            "author": "Aditi Singh",
+            "year": "2025",
+            "journal-title": "Agentic retrieval-augmented generation: A survey on agentic rag"
+          },
+          {
+            "key": "ref63",
+            "author": "Jiashuo Sun",
+            "year": "2023",
+            "journal-title": "Think-on-graph: Deep and responsible reasoning of large language model on knowledge graph"
+          },
+          {
+            "key": "ref64",
+            "author": "Yuanfu Sun",
+            "year": "2026",
+            "journal-title": "Agentgl: Towards agentic graph learning with llms via reinforcement learning"
+          },
+          {
+            "key": "ref65",
+            "first-page": "14442",
+            "article-title": "Hydrarag: Structured cross-source enhanced large language model reasoning",
+            "author": "Xingyu Tan",
+            "year": "2025",
+            "journal-title": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing"
+          },
+          {
+            "key": "ref66",
+            "author": "Inc Tigergraph",
+            "journal-title": "Enterprise graph database and analytics platform"
+          },
+          {
+            "key": "ref67",
+            "author": "Hong Ting Tsang",
+            "year": "2025",
+            "journal-title": "Autograph-r1: End-to-end reinforcement learning for knowledge graph construction"
+          },
+          {
+            "key": "ref68",
+            "author": "Ryszard Tuora",
+            "year": "2026",
+            "journal-title": "Unweaving the knots of graphrag-turns out vectorrag is almost enough"
+          },
+          {
+            "key": "ref69",
+            "author": "Cunda Wang",
+            "year": "2026",
+            "journal-title": "Debate to align: Reliable entity alignment through two-stage multi-agent debate"
+          },
+          {
+            "key": "ref70",
+            "first-page": "22680",
+            "article-title": "Causalrag: Integrating causal graphs into retrieval-augmented generation",
+            "author": "Nengbo Wang",
+            "year": "2025",
+            "journal-title": "Findings of the Association for Computational Linguistics: ACL 2025"
+          },
+          {
+            "key": "ref71",
+            "author": "Di Wu",
+            "year": "2024",
+            "journal-title": "Longmemeval: Benchmarking chat assistants on long-term interactive memory"
+          },
+          {
+            "key": "ref72",
+            "author": "Dingjun Wu",
+            "year": "2025",
+            "journal-title": "Kg-infused rag: Augmenting corpusbased rag with external knowledge graphs"
+          },
+          {
+            "key": "ref73",
+            "author": "Zhishang Xiang",
+            "year": "2025",
+            "journal-title": "When to use graphs in rag: A comprehensive analysis for graph retrieval-augmented generation"
+          },
+          {
+            "key": "ref74",
+            "author": "Yilin Xiao",
+            "year": "2026",
+            "journal-title": "Logicpoison: Logical attacks on graph retrieval-augmented generation"
+          },
+          {
+            "key": "ref75",
+            "first-page": "52040",
+            "article-title": "Osworld: Benchmarking multimodal agents for open-ended tasks in real computer environments",
+            "volume": "37",
+            "author": "Tianbao Xie",
+            "year": "2024",
+            "journal-title": "Advances in Neural Information Processing Systems"
+          },
+          {
+            "key": "ref76",
+            "author": "Shuwen Xu",
+            "year": "2026",
+            "journal-title": "Graphwalker: Agentic knowledge graph question answering via synthetic trajectory curriculum"
+          },
+          {
+            "key": "ref77",
+            "author": "Tianyang Xu",
+            "year": "2025",
+            "journal-title": "Structuring graph-based rag with heterogeneous nodes"
+          },
+          {
+            "key": "ref78",
+            "author": "Chang Yang",
+            "year": "2026",
+            "journal-title": "Graph-based agent memory: Taxonomy, techniques, and applications"
+          },
+          {
+            "key": "ref79",
+            "author": "Shuhua Yang",
+            "year": "2026",
+            "journal-title": "Query-efficient agentic graph extraction attacks on graphrag systems"
+          },
+          {
+            "key": "ref80",
+            "author": "Shunyu Yao",
+            "year": "2022",
+            "journal-title": "React: Synergizing reasoning and acting in language models"
+          },
+          {
+            "key": "ref81",
+            "author": "Asaf Yehudai",
+            "year": "2025",
+            "journal-title": "Survey on evaluation of llm-based agents"
+          },
+          {
+            "key": "ref82",
+            "first-page": "1398",
+            "article-title": "Graphrag-r1: Graph retrieval-augmented generation with process-constrained reinforcement learning",
+            "author": "Chuanyue Yu",
+            "year": "2026",
+            "journal-title": "Proceedings of the ACM Web Conference 2026"
+          },
+          {
+            "key": "ref83",
+            "author": "Yasaman Zarrinkia",
+            "year": "2026",
+            "journal-title": "The reasoning bottleneck in graph-rag: Structured prompting and context compression for multi-hop qa"
+          },
+          {
+            "key": "ref84",
+            "article-title": "Open-source library",
+            "author": "Zep Software",
+            "year": "2024",
+            "journal-title": "Build real-time knowledge graphs for AI agents"
+          },
+          {
+            "key": "ref85",
+            "author": "Qinggang Zhang",
+            "year": "2025",
+            "journal-title": "A survey of graph retrieval-augmented generation for customized large language models"
+          },
+          {
+            "key": "ref86",
+            "author": "Yibo Zhao",
+            "year": "2025",
+            "journal-title": "E\ufffd2graphrag: Streamlining graph-based rag for high efficiency and effectiveness"
+          },
+          {
+            "key": "ref87",
+            "author": "Shuyan Zhou",
+            "year": "2023",
+            "journal-title": "A realistic web environment for building autonomous agents"
+          },
+          {
+            "issue": "10",
+            "key": "ref88",
+            "first-page": "1",
+            "article-title": "Graph-based approaches and functionalities in retrieval-augmented generation: A comprehensive survey",
+            "volume": "58",
+            "author": "Zulun Zhu",
+            "year": "2026",
+            "journal-title": "ACM Computing Surveys"
+          },
+          {
+            "key": "ref89",
+            "author": "Rog [ Luo",
+            "year": "2023"
+          },
+          {
+            "key": "ref90",
+            "author": "[ Structgpt",
+            "year": "2023"
+          },
+          {
+            "key": "ref91",
+            "author": "[ Graphrag",
+            "year": "2025"
+          },
+          {
+            "key": "ref92",
+            "author": "[ Knowtrace",
+            "year": "2025"
+          },
+          {
+            "key": "ref93",
+            "author": "Hydrarag [tan",
+            "year": "2025"
+          },
+          {
+            "key": "ref94",
+            "author": "[ Agentgl",
+            "year": "2026"
+          },
+          {
+            "key": "ref95",
+            "author": "[ Graphwalker",
+            "year": "2026"
+          },
+          {
+            "key": "ref96",
+            "author": "Rag Beyond",
+            "year": "2026"
+          },
+          {
+            "key": "ref97",
+            "author": "[ Kgirag",
+            "year": "2026"
+          },
+          {
+            "key": "ref98",
+            "author": "Yang",
+            "year": "2026",
+            "journal-title": "Graph Extraction Attacks"
+          },
+          {
+            "key": "ref99",
+            "author": "; Matrag [mehta",
+            "year": "2026"
+          },
+          {
+            "key": "ref100",
+            "author": "Ea-Agent [nan",
+            "year": "2026"
+          },
+          {
+            "key": "ref101",
+            "author": "Caesar [ Liang",
+            "year": "2026"
+          },
+          {
+            "key": "ref102",
+            "author": "Reasoning Bottleneck",
+            "year": "2026"
+          },
+          {
+            "key": "ref103",
+            "author": "Lau",
+            "year": "2026",
+            "journal-title": "Breaking the Static Graph"
+          },
+          {
+            "key": "ref104",
+            "author": "Tcm-Diffrag [ Li",
+            "year": "2026",
+            "journal-title": "Legal Arena LLM"
+          },
+          {
+            "key": "ref105",
+            "author": "Tkg-Thinker [ Jiang",
+            "year": "2026"
+          },
+          {
+            "key": "ref106",
+            "author": "E",
+            "year": "2025"
+          },
+          {
+            "key": "ref107",
+            "year": "2026",
+            "journal-title": "Enterprise Agentic Crawling [Chakraborty and Guha"
+          },
+          {
+            "key": "ref108",
+            "year": "2025",
+            "journal-title": "Floor Plan Parsing [Ayanzadeh and Oates"
+          },
+          {
+            "key": "ref109",
+            "author": "[ Verigraphi",
+            "year": "2026"
+          },
+          {
+            "key": "ref110",
+            "author": "Ea-Agent [nan",
+            "year": "2026"
+          },
+          {
+            "key": "ref111",
+            "author": "Caesar [ Liang",
+            "year": "2026"
+          },
+          {
+            "key": "ref112",
+            "journal-title": "Actor row (actor, indexing): GraphRAG"
+          },
+          {
+            "key": "ref113",
+            "author": "[ Lightrag",
+            "year": "2024"
+          },
+          {
+            "key": "ref114",
+            "author": "[ Hipporag",
+            "year": "2024"
+          },
+          {
+            "key": "ref115",
+            "author": "; Hipporag",
+            "year": "2025"
+          },
+          {
+            "key": "ref116",
+            "author": "[ Graphrag",
+            "year": "2025"
+          },
+          {
+            "key": "ref117",
+            "author": "[ Noderag",
+            "year": "2025"
+          },
+          {
+            "key": "ref118",
+            "author": "[ Atomicrag",
+            "year": "2026"
+          },
+          {
+            "key": "ref119",
+            "year": "2026",
+            "journal-title": "Enterprise Agentic Crawling [Chakraborty and Guha"
+          },
+          {
+            "key": "ref120",
+            "journal-title": "Floor Plan Parsing"
+          },
+          {
+            "key": "ref121",
+            "author": "[ Hipporag",
+            "year": "2024"
+          },
+          {
+            "key": "ref122",
+            "author": "[ Tog",
+            "year": "2023"
+          },
+          {
+            "key": "ref123",
+            "author": "Rog [ Luo",
+            "year": "2023"
+          },
+          {
+            "key": "ref124",
+            "author": "[ Structgpt",
+            "year": "2023"
+          },
+          {
+            "key": "ref125",
+            "author": "E",
+            "year": "2025"
+          },
+          {
+            "key": "ref126",
+            "author": "[ Noderag",
+            "year": "2025"
+          },
+          {
+            "key": "ref127",
+            "author": "Kg-Infused Rag [ Wu",
+            "year": "2025"
+          },
+          {
+            "key": "ref128",
+            "author": "[ Knowtrace",
+            "year": "2025"
+          },
+          {
+            "key": "ref129",
+            "author": "Hydrarag [tan",
+            "year": "2025"
+          },
+          {
+            "key": "ref130",
+            "author": "[ Agentgl",
+            "year": "2026"
+          },
+          {
+            "key": "ref131",
+            "author": "[ Graphwalker",
+            "year": "2026"
+          },
+          {
+            "key": "ref132",
+            "author": "Rag Beyond",
+            "year": "2026"
+          },
+          {
+            "key": "ref133",
+            "author": "[ Kgirag",
+            "year": "2026"
+          },
+          {
+            "key": "ref134",
+            "author": "[ Evorag",
+            "year": "2026"
+          },
+          {
+            "key": "ref135",
+            "author": "Yang",
+            "year": "2026",
+            "journal-title": "Graph Extraction Attacks"
+          },
+          {
+            "key": "ref136",
+            "author": "; Matrag [mehta",
+            "year": "2026"
+          },
+          {
+            "key": "ref137",
+            "author": "Ea-Agent [nan",
+            "year": "2026"
+          },
+          {
+            "key": "ref138",
+            "author": "[ Atomicrag",
+            "year": "2026"
+          },
+          {
+            "key": "ref139",
+            "author": "Chatp&id",
+            "year": "2026",
+            "journal-title": "Alimin and Schweidtmann"
+          },
+          {
+            "key": "ref140",
+            "author": "[ Graphrag",
+            "year": "2026"
+          },
+          {
+            "key": "ref141",
+            "author": "Ds-Llm Tb Care",
+            "year": "2026"
+          },
+          {
+            "key": "ref142",
+            "author": "Tcm-Diffrag [ Li",
+            "year": "2026"
+          },
+          {
+            "key": "ref143",
+            "author": "Legal Arena",
+            "year": "2026"
+          },
+          {
+            "key": "ref144",
+            "author": "Tkg-Thinker [ Jiang",
+            "year": "2026"
+          },
+          {
+            "key": "ref145",
+            "author": "Caesar [ Liang",
+            "year": "2026"
+          },
+          {
+            "key": "ref146",
+            "author": "Lau",
+            "year": "2026",
+            "journal-title": "Breaking the Static Graph"
+          },
+          {
+            "key": "ref147",
+            "author": "[ Lightrag",
+            "year": "2024"
+          },
+          {
+            "key": "ref148",
+            "author": "[ Graphrag",
+            "year": "2025"
+          },
+          {
+            "key": "ref149",
+            "author": "[ Noderag",
+            "year": "2025"
+          },
+          {
+            "key": "ref150",
+            "author": "[ Knowtrace",
+            "year": "2025"
+          },
+          {
+            "key": "ref151",
+            "year": "2026",
+            "journal-title": "Enterprise Agentic Crawling [Chakraborty and Guha"
+          },
+          {
+            "key": "ref152",
+            "year": "2025",
+            "journal-title": "Floor Plan Parsing [Ayanzadeh and Oates"
+          },
+          {
+            "key": "ref153",
+            "author": "[ Evorag",
+            "year": "2026"
+          },
+          {
+            "key": "ref154",
+            "author": "Ea-Agent [nan",
+            "year": "2026"
+          },
+          {
+            "key": "ref155",
+            "author": "[ Atomicrag",
+            "year": "2026"
+          },
+          {
+            "key": "ref156",
+            "author": "Chatp&id",
+            "year": "2026",
+            "journal-title": "Alimin and Schweidtmann"
+          },
+          {
+            "key": "ref157",
+            "author": "[ Graphrag",
+            "year": "2026"
+          },
+          {
+            "key": "ref158",
+            "author": "[ Verigraphi",
+            "year": "2026"
+          },
+          {
+            "key": "ref159",
+            "author": "Caesar [ Liang",
+            "year": "2026"
+          },
+          {
+            "key": "ref160",
+            "journal-title": "Critic row (critic, indexing): UnWeaving GraphRAG [Tuora et al., 2026] (skeptical reanalysis of indexing and retrieval). (critic, traversal): Do We Still Need GraphRAG?"
+          },
+          {
+            "key": "ref161",
+            "author": "Rag Beyond",
+            "year": "2026"
+          },
+          {
+            "key": "ref162",
+            "author": "; Matrag [mehta",
+            "year": "2026"
+          },
+          {
+            "key": "ref163",
+            "author": "Xgrag [li",
+            "year": "2026"
+          },
+          {
+            "key": "ref164",
+            "author": "Reasoning Bottleneck",
+            "year": "2026"
+          },
+          {
+            "key": "ref165",
+            "author": "Unweaving Graphrag",
+            "year": "2026",
+            "journal-title": "Legal Arena LLM"
+          },
+          {
+            "key": "ref166",
+            "author": "Lau",
+            "year": "2026",
+            "journal-title": "Breaking the Static Graph"
+          },
+          {
+            "key": "ref167",
+            "author": "[ Graphrag",
+            "year": "2026"
+          },
+          {
+            "key": "ref168",
+            "author": "Islam",
+            "year": "2026"
+          },
+          {
+            "key": "ref169",
+            "author": "[ Evorag",
+            "year": "2026",
+            "journal-title": "Memory row (memory, indexing): LightRAG"
+          },
+          {
+            "key": "ref170",
+            "author": "[ Hipporag",
+            "year": "2024"
+          },
+          {
+            "key": "ref171",
+            "author": "; Hipporag",
+            "year": "2025"
+          },
+          {
+            "key": "ref172",
+            "author": "[ Hipporag",
+            "year": "2024"
+          },
+          {
+            "key": "ref173",
+            "author": "; Hipporag",
+            "year": "2025"
+          },
+          {
+            "key": "ref174",
+            "author": "[ Knowtrace",
+            "year": "2025"
+          },
+          {
+            "key": "ref175",
+            "author": "[ Evorag",
+            "year": "2026"
+          },
+          {
+            "key": "ref176",
+            "author": "Caesar [ Liang",
+            "year": "2026"
+          },
+          {
+            "key": "ref177",
+            "author": "; Hipporag",
+            "year": "2025"
+          },
+          {
+            "key": "ref178",
+            "author": "[ Knowtrace",
+            "year": "2025"
+          },
+          {
+            "key": "ref179",
+            "author": "[ Evorag",
+            "year": "2026"
+          },
+          {
+            "key": "ref180",
+            "author": "Caesar [ Liang",
+            "year": "2026"
+          },
+          {
+            "key": "ref181",
+            "article-title": "Sparsest populated cells are (critic, indexing) at 1 and (memory, indexing), (critic, construction), (planner, indexing) each at 3; these correspond to the open directions analyzed in Section 9. tools. We cite these frameworks as the operational context in which Agentic GraphRAG methods are typically realized, not as evidence for any particular method's empirical gains. Scope note. Tooling evolves fast. We list representative options current as of the survey freeze date; this is not a product-comparison table. Vendor-specific feature claims are not re-reported here",
+            "journal-title": "Cell counts"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              13
+            ]
+          ],
+          "date-time": "2026-05-13T02:55:39Z",
+          "timestamp": 1778640939000
+        },
+        "score": 36.60557,
+        "resource": {
+          "primary": {
+            "URL": "https://www.ssrn.com/abstract=6713979"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "references-count": 181,
+        "URL": "https://doi.org/10.2139/ssrn.6713979",
+        "published": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "subtype": "preprint"
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              6
+            ]
+          ],
+          "date-time": "2026-05-06T17:13:30Z",
+          "timestamp": 1778087610972,
+          "version": "3.51.4"
+        },
+        "reference-count": 0,
+        "publisher": "Edtech Publishers (OPC) Private Limited",
+        "issue": "05",
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "short-container-title": [
+          "ISJEM"
+        ],
+        "abstract": "<jats:p>Abstract - This work focuses on the two crucial bottlenecks in Retrieval-Augmented Generation (RAG): high inference latency and expensive computation cost. RAG enhances the factual correctness of Large Language Models (LLMs) by utilizing external knowledge sources; However, the auto-To achieve a good recall, the system applies a two-way retrieval mechanism:\n\nDense retrieval: This module uses BAAI/bge-small-en-v1.5 to create a 384-dimensional embedding space, where queries and documents are mapped. The embeddings are stored in a FAISS IndexFlatL2.\nSparse retrieval: This module uses TF-IDF vectorization to capture an exact keyword match.\nReranking: A simple heuristic mechanism of matching substrings of the query terms in the documents selected to perform the final step of ranking them for prompt\n\nintroduce a novel speculative RAG framework that combines hybrid retrieval with speculative decoding. Our framework employs hybrid dense vector search (BGE-small) and sparse keyword search (TF-IDF) for enhanced recall followed by a lightweight re-ranker model. A compact draft model (TinyLlama-1.1B) makes tentative future token generation, then a larger verifier model (Mistral-7B) checks the correctness of the candidate token. Empirical experiments demonstrate 33% and 29% improvement in inference latency and token reduction, respectively, compared to the baseline of a typical 7B model, while retaining 94% accuracy on factoid tasks.\n\nKey Words: Retrieval-Augmented Generation, Speculative Decoding, Large Language Models, Inference Optimization, Hybrid Retrieval</jats:p>",
+        "DOI": "10.55041/isjem07213",
+        "type": "journal-article",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              6
+            ]
+          ],
+          "date-time": "2026-05-06T16:40:09Z",
+          "timestamp": 1778085609000
+        },
+        "page": "1-2",
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference"
+        ],
+        "prefix": "10.55041",
+        "volume": "05",
+        "author": [
+          {
+            "given": "Dr. Sumalatha",
+            "family": "P",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Manoj",
+            "family": "Kumar",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "33635",
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              6
+            ]
+          ]
+        },
+        "container-title": [
+          "International Scientific Journal of Engineering and Management"
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              6
+            ]
+          ],
+          "date-time": "2026-05-06T16:40:10Z",
+          "timestamp": 1778085610000
+        },
+        "score": 36.594097,
+        "resource": {
+          "primary": {
+            "URL": "https://isjem.com/download/speculative-retrieval-augmented-generation-for-cost-efficient-large-language-model-inference/"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              6
+            ]
+          ]
+        },
+        "references-count": 0,
+        "journal-issue": {
+          "issue": "05",
+          "published-online": {
+            "date-parts": [
+              [
+                2026,
+                5,
+                6
+              ]
+            ]
+          }
+        },
+        "URL": "https://doi.org/10.55041/isjem07213",
+        "ISSN": [
+          "2583-6129"
+        ],
+        "issn-type": [
+          {
+            "value": "2583-6129",
+            "type": "electronic"
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              6
+            ]
+          ]
+        }
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              14
+            ]
+          ],
+          "date-time": "2026-05-14T14:47:26Z",
+          "timestamp": 1778770046894,
+          "version": "3.51.4"
+        },
+        "reference-count": 41,
+        "publisher": "MDPI AG",
+        "issue": "5",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  2,
+                  26
+                ]
+              ],
+              "date-time": "2026-02-26T00:00:00Z",
+              "timestamp": 1772064000000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        ],
+        "funder": [
+          {
+            "DOI": "10.13039/501100002462",
+            "name": "Chungnam National University",
+            "doi-asserted-by": "crossref",
+            "id": [
+              {
+                "id": "10.13039/501100002462",
+                "id-type": "DOI",
+                "asserted-by": "crossref"
+              }
+            ]
+          }
+        ],
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "short-container-title": [
+          "Applied Sciences"
+        ],
+        "abstract": "<jats:p>Recent GraphRAG methods based on knowledge graphs (KGs) primarily rely on either under-reasoning or a structural path-level retriever, which prevents them from jointly capturing fine-grained semantic relevance and explicit multi-hop reasoning paths. This separation often results in semantic mismatch\u2014where logical links are missing\u2014or structural over-constraint in reasoning\u2014 where rigid dependencies limit flexible reasoning\u2014thereby degrading both answer accuracy and the reliability of evidence in complex KGQA tasks. To address these issues, we propose HybRAG, a hybrid retrieval framework that synergistically integrates a semantic node-level retriever and structural path-level retriever. HybRAG constructs a hybrid subgraph that jointly reflects the semantic proximity of entities and the relational structures encoded in the KG. Furthermore, we incorporate retrieval-augmented fine-tuning, which enables the model to internalize advanced reasoning strategies for interpreting disparate semantic and structural signals, rather than merely memorizing domain facts. Through extensive experiments on the WebQSP and CWQ benchmarks, we demonstrate that HybRAG effectively bridges the gap between LLM-centric semantic approaches and GNN-centric structural approaches, outperforming single-retriever baselines. Our findings, including detailed sensitivity and ablation analyses, provide empirical evidence that the systematic alignment of semantic and structural signals is essential for ensuring the reasoning reliability and scalability of next-generation GraphRAG systems.</jats:p>",
+        "DOI": "10.3390/app16052244",
+        "type": "journal-article",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              26
+            ]
+          ],
+          "date-time": "2026-02-26T10:33:02Z",
+          "timestamp": 1772101982000
+        },
+        "page": "2244",
+        "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+        "source": "Crossref",
+        "is-referenced-by-count": 1,
+        "title": [
+          "Hybrid Retrieval-Augmented Generation: Semantic and Structural Integration for Large Language Model Reasoning"
+        ],
+        "prefix": "10.3390",
+        "volume": "16",
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0009-0003-9573-2916",
+            "authenticated-orcid": false,
+            "given": "Hyewon",
+            "family": "Lee",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Department of Computer Science and Engineering, Chungnam National University, Daejeon 34134, Republic of Korea"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-5924-3398",
+            "authenticated-orcid": false,
+            "given": "Sungsu",
+            "family": "Lim",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Computer Science and Engineering, Chungnam National University, Daejeon 34134, Republic of Korea"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "1968",
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              26
+            ]
+          ]
+        },
+        "reference": [
+          {
+            "key": "ref_1",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Fan, W., Ding, Y., Ning, L., Wang, S., Li, H., Yin, D., Chua, T.S., and Li, Q. (2024). A survey on rag meeting llms: Towards retrieval-augmented large language models. KDD \u201924: The 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining, Association for Computing Machinery.",
+            "DOI": "10.1145/3637528.3671470"
+          },
+          {
+            "key": "ref_2",
+            "unstructured": "Touvron, H., Martin, L., Stone, K., Albert, P., Almahairi, A., Babaei, Y., Bashlykov, N., Batra, S., Bhargava, P., and Bhosale, S. (2023). Llama 2: Open foundation and fine-tuned chat models. arXiv."
+          },
+          {
+            "key": "ref_3",
+            "unstructured": "Grattafiori, A., Dubey, A., Jauhri, A., Pandey, A., Kadian, A., Al-Dahle, A., Letman, A., Mathur, A., Schelten, A., and Vaughan, A. (2024). The llama 3 herd of models. arXiv."
+          },
+          {
+            "key": "ref_4",
+            "unstructured": "OpenAI (2026, February 24). Introducing ChatGPT. 2022. Available online: https://openai.com/index/chatgpt/."
+          },
+          {
+            "key": "ref_5",
+            "unstructured": "Peng, B., Zhu, Y., Liu, Y., Bo, X., Shi, H., Hong, C., Zhang, Y., and Tang, S. (2024). Graph retrieval-augmented generation: A survey. arXiv."
+          },
+          {
+            "key": "ref_6",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Karpukhin, V., Oguz, B., Min, S., Lewis, P.S., Wu, L., Edunov, S., Chen, D., and Yih, W.T. (2020). Dense Passage Retrieval for Open-Domain Question Answering. 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP), Association for Computational Linguistics.",
+            "DOI": "10.18653/v1/2020.emnlp-main.550"
+          },
+          {
+            "key": "ref_7",
+            "unstructured": "Luo, L., Li, Y., Haffari, G., and Pan, S. (2024, January 7\u201311). Reasoning on Graphs: Faithful and Interpretable Large language Model Reasoning. Proceedings of the International Conference on Learning Representations ICLR, Vienna, Austria."
+          },
+          {
+            "key": "ref_8",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Li, S., Gao, Y., Jiang, H., Yin, Q., Li, Z., Yan, X., Zhang, C., and Yin, B. (2023). Graph reasoning for question answering with triplet retrieval. Findings of the Association for Computational Linguistics: ACL 2023, Association for Computational Linguistics.",
+            "DOI": "10.18653/v1/2023.findings-acl.208"
+          },
+          {
+            "key": "ref_9",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Panda, P., Agarwal, A., Devaguptapu, C., Kaul, M., and Ap, P. (2024). HOLMES: Hyper-relational knowledge graphs for multi-hop question answering using LLMs. 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), Association for Computational Linguistics.",
+            "DOI": "10.18653/v1/2024.acl-long.717"
+          },
+          {
+            "key": "ref_10",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Yasunaga, M., Ren, H., Bosselut, A., Liang, P., and Leskovec, J. (2021). QA-GNN: Reasoning with language models and knowledge graphs for question answering. 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Association for Computational Linguistics.",
+            "DOI": "10.18653/v1/2021.naacl-main.45"
+          },
+          {
+            "key": "ref_11",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Dehghan, M., Alomrani, M., Bagga, S., Alfonso-Hermelo, D., Bibi, K., Ghaddar, A., Zhang, Y., Li, X., Hao, J., and Liu, Q. (2024). EWEK-QA: Enhanced Web and Efficient Knowledge Graph Retrieval for Citation-based Question Answering Systems. 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), Association for Computational Linguistics.",
+            "DOI": "10.18653/v1/2024.acl-long.764"
+          },
+          {
+            "key": "ref_12",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Saxena, A., Tripathi, A., and Talukdar, P. (2020). Improving multi-hop question answering over knowledge graphs using knowledge base embeddings. 58th Annual Meeting of the Association for Computational Linguistics, Association for Computational Linguistics.",
+            "DOI": "10.18653/v1/2020.acl-main.412"
+          },
+          {
+            "key": "ref_13",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Wang, K., Duan, F., Wang, S., Li, P., Xian, Y., Yin, C., Rong, W., and Xiong, Z. (2023). Knowledge-driven cot: Exploring faithful reasoning in llms for knowledge-intensive question answering. arXiv.",
+            "DOI": "10.18293/SEKE2023-023"
+          },
+          {
+            "key": "ref_14",
+            "unstructured": "Sun, J., Xu, C., Tang, L., Wang, S., Lin, C., Gong, Y., Ni, L.M., Shum, H., and Guo, J. (2024, January 7\u201311). Think-on-Graph: Deep and Responsible Reasoning of Large Language Model on Knowledge Graph. Proceedings of the International Conference on Learning Representations ICLR, Vienna, Austria."
+          },
+          {
+            "key": "ref_15",
+            "first-page": "132876",
+            "article-title": "G-retriever: Retrieval-augmented generation for textual graph understanding and question answering",
+            "volume": "37",
+            "author": "He",
+            "year": "2024",
+            "journal-title": "Adv. Neural Inf. Process. Syst."
+          },
+          {
+            "key": "ref_16",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Mavromatis, C., and Karypis, G. (2025). GNN-RAG: Graph Neural Retrieval for Efficient Large Language Model Reasoning on Knowledge Graphs. Findings of the Association for Computational Linguistics: ACL 2025, Association for Computational Linguistics.",
+            "DOI": "10.18653/v1/2025.findings-acl.856"
+          },
+          {
+            "key": "ref_17",
+            "unstructured": "Zhang, Q., Chen, S., Bei, Y., Yuan, Z., Zhou, H., Hong, Z., Dong, J., Chen, H., Chang, Y., and Huang, X. (2025). A survey of graph retrieval-augmented generation for customized large language models. arXiv."
+          },
+          {
+            "key": "ref_18",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Jeong, S., Choi, M., Kim, J.Y., Yoon, S., and Lim, S. (2026). Metadata Meets LLMs: Constructing Knowledge-Rich Citation Networks with CoT-Enhanced Representations. WSDM \u201926:The Nineteenth ACM International Conference on Web Search and Data Mining, Association for Computing Machinery.",
+            "DOI": "10.1145/3773966.3779395"
+          },
+          {
+            "key": "ref_19",
+            "doi-asserted-by": "crossref",
+            "first-page": "241",
+            "DOI": "10.1007/s13740-021-00128-9",
+            "article-title": "What is in the KGQA benchmark datasets? Survey on challenges in datasets for question answering on knowledge graphs",
+            "volume": "10",
+            "author": "Steinmetz",
+            "year": "2021",
+            "journal-title": "J. Data Semant."
+          },
+          {
+            "key": "ref_20",
+            "first-page": "9459",
+            "article-title": "Retrieval-augmented generation for knowledge-intensive nlp tasks",
+            "volume": "33",
+            "author": "Lewis",
+            "year": "2020",
+            "journal-title": "Adv. Neural Inf. Process. Syst."
+          },
+          {
+            "key": "ref_21",
+            "unstructured": "Guu, K., Lee, K., Tung, Z., Pasupat, P., and Chang, M. (2020). Retrieval augmented language model pre-training. 37th International Conference on Machine Learning, MLR Press."
+          },
+          {
+            "key": "ref_22",
+            "unstructured": "Gao, Y., Xiong, Y., Gao, X., Jia, K., Pan, J., Bi, Y., Dai, Y., Sun, J., Wang, H., and Wang, H. (2023). Retrieval-augmented generation for large language models: A survey. arXiv."
+          },
+          {
+            "key": "ref_23",
+            "unstructured": "Han, H., Ma, L., Shomer, H., Wang, Y., Lei, Y., Guo, K., Hua, Z., Long, B., Liu, H., and Aggarwal, C.C. (2025). Rag vs. graphrag: A systematic evaluation and key insights. arXiv."
+          },
+          {
+            "key": "ref_24",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Ren, X., Tang, J., Yin, D., Chawla, N., and Huang, C. (2024). A survey of large language models for graphs. KDD \u201924: The 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining, Association for Computing Machinery.",
+            "DOI": "10.1145/3637528.3671460"
+          },
+          {
+            "key": "ref_25",
+            "unstructured": "Edge, D., Trinh, H., Cheng, N., Bradley, J., Chao, A., Mody, A., Truitt, S., Metropolitansky, D., Ness, R.O., and Larson, J. (2024). From local to global: A graph rag approach to query-focused summarization. arXiv."
+          },
+          {
+            "key": "ref_26",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Li, Y., Zhang, X., Luo, L., Chang, H., Ren, Y., King, I., and Li, J. (2025). G-refer: Graph retrieval-augmented large language model for explainable recommendation. WWW \u201925: The ACM Web Conference 2025, Association for Computing Machinery.",
+            "DOI": "10.1145/3696410.3714727"
+          },
+          {
+            "key": "ref_27",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Reimers, N., and Gurevych, I. (2019). Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks. 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), Association for Computational Linguistics.",
+            "DOI": "10.18653/v1/D19-1410"
+          },
+          {
+            "key": "ref_28",
+            "unstructured": "Devlin, J., Chang, M.W., Lee, K., and Toutanova, K. (2019). Bert: Pre-training of deep bidirectional transformers for language understanding. 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Association for Computational Linguistics."
+          },
+          {
+            "key": "ref_29",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Mavromatis, C., and Karypis, G. (2022). ReaRev: Adaptive Reasoning for Question Answering over Knowledge Graphs. Findings of the Association for Computational Linguistics: EMNLP 2022, Association for Computational Linguistics.",
+            "DOI": "10.18653/v1/2022.findings-emnlp.181"
+          },
+          {
+            "key": "ref_30",
+            "unstructured": "Kipf, T.N., and Welling, M. (2017, January 24\u201326). Semi-supervised classification with graph convolutional networks. Proceedings of the International Conference on Learning Representations, Toulon, France."
+          },
+          {
+            "key": "ref_31",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Jiang, J., Zhou, K., Dong, Z., Ye, K., Zhao, W.X., and Wen, J.R. (2023). StructGPT: A General Framework for Large Language Model to Reason over Structured Data. 2023 Conference on Empirical Methods in Natural Language Processing, Association for Computational Linguistics.",
+            "DOI": "10.18653/v1/2023.emnlp-main.574"
+          },
+          {
+            "key": "ref_32",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Sui, Y., He, Y., Liu, N., He, X., Wang, K., and Hooi, B. (2025). FiDeLiS: Faithful Reasoning in Large Language Models for Knowledge Graph Question Answering. Findings of the Association for Computational Linguistics: ACL 2025, Association for Computational Linguistics.",
+            "DOI": "10.18653/v1/2025.findings-acl.436"
+          },
+          {
+            "key": "ref_33",
+            "unstructured": "Zhang, T., Patil, S.G., Jain, N., Shen, S., Zaharia, M., Stoica, I., and Gonzalez, J.E. (2024, January 7\u20139). Raft: Adapting language model to domain specific rag. Proceedings of the First Conference on Language Modeling, Pennsylvania, PA, USA."
+          },
+          {
+            "key": "ref_34",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Ovadia, O., Brief, M., Mishaeli, M., and Elisha, O. (2024). Fine-tuning or retrieval? comparing knowledge injection in llms. 2024 Conference on Empirical Methods in Natural Language Processing, Association for Computational Linguistics.",
+            "DOI": "10.18653/v1/2024.emnlp-main.15"
+          },
+          {
+            "key": "ref_35",
+            "unstructured": "Hu, E.J., Shen, Y., Wallis, P., Allen-Zhu, Z., Li, Y., Wang, S., Wang, L., and Chen, W. (2022, January 25\u201329). LoRA: Low-Rank Adaptation of Large Language Models. Proceedings of the 2022 International Conference on Learning Representations, Virtual."
+          },
+          {
+            "key": "ref_36",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Yih, W.t., Richardson, M., Meek, C., Chang, M.W., and Suh, J. (2016). The value of semantic parse labeling for knowledge base question answering. 54th Annual Meeting of the Association for Computational Linguistics, Association for Computational Linguistics.",
+            "DOI": "10.18653/v1/P16-2033"
+          },
+          {
+            "key": "ref_37",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Talmor, A., and Berant, J. (2018). The Web as a Knowledge-Base for Answering Complex Questions. 2018 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Association for Computational Linguistics.",
+            "DOI": "10.18653/v1/N18-1059"
+          },
+          {
+            "key": "ref_38",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Bollacker, K., Evans, C., Paritosh, P., Sturge, T., and Taylor, J. (2008). Freebase: A collaboratively created graph database for structuring human knowledge. SIGMOD/PODS \u201908: SIGMOD/PODS \u201908\u2014International Conference on Management of Data, Association for Computing Machinery.",
+            "DOI": "10.1145/1376616.1376746"
+          },
+          {
+            "key": "ref_39",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Es, S., James, J., Anke, L.E., and Schockaert, S. (2024). Ragas: Automated evaluation of retrieval augmented generation. Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics: System Demonstrations, Association for Computational Linguistics.",
+            "DOI": "10.18653/v1/2024.eacl-demo.16"
+          },
+          {
+            "key": "ref_40",
+            "doi-asserted-by": "crossref",
+            "first-page": "3580",
+            "DOI": "10.1109/TKDE.2024.3352100",
+            "article-title": "Unifying large language models and knowledge graphs: A roadmap",
+            "volume": "36",
+            "author": "Pan",
+            "year": "2024",
+            "journal-title": "IEEE Trans. Knowl. Data Eng."
+          },
+          {
+            "key": "ref_41",
+            "doi-asserted-by": "crossref",
+            "first-page": "248",
+            "DOI": "10.1145/3571730",
+            "article-title": "Survey of hallucination in natural language generation",
+            "volume": "55",
+            "author": "Ji",
+            "year": "2023",
+            "journal-title": "ACM Comput. Surv."
+          }
+        ],
+        "container-title": [
+          "Applied Sciences"
+        ],
+        "language": "en",
+        "link": [
+          {
+            "URL": "https://www.mdpi.com/2076-3417/16/5/2244/pdf",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              28
+            ]
+          ],
+          "date-time": "2026-02-28T05:20:35Z",
+          "timestamp": 1772256035000
+        },
+        "score": 36.531837,
+        "resource": {
+          "primary": {
+            "URL": "https://www.mdpi.com/2076-3417/16/5/2244"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              26
+            ]
+          ]
+        },
+        "references-count": 41,
+        "journal-issue": {
+          "issue": "5",
+          "published-online": {
+            "date-parts": [
+              [
+                2026,
+                3
+              ]
+            ]
+          }
+        },
+        "alternative-id": [
+          "app16052244"
+        ],
+        "URL": "https://doi.org/10.3390/app16052244",
+        "ISSN": [
+          "2076-3417"
+        ],
+        "issn-type": [
+          {
+            "value": "2076-3417",
+            "type": "electronic"
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              26
+            ]
+          ]
+        }
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              13
+            ]
+          ],
+          "date-time": "2026-02-13T03:03:17Z",
+          "timestamp": 1770951797952,
+          "version": "3.50.1"
+        },
+        "posted": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              12
+            ]
+          ]
+        },
+        "group-title": "Medicine and Pharmacology",
+        "reference-count": 0,
+        "publisher": "MDPI AG",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  2,
+                  12
+                ]
+              ],
+              "date-time": "2026-02-12T00:00:00Z",
+              "timestamp": 1770854400000
+            },
+            "content-version": "unspecified",
+            "delay-in-days": 0,
+            "URL": "http://creativecommons.org/licenses/by/4.0"
+          }
+        ],
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "accepted": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              11
+            ]
+          ]
+        },
+        "abstract": "<jats:p>The demand for efficient and accurate Clinical Decision Support Systems (CDSS) is growing rapidly, driven by the escalating volume of medical data. While Large Language Models (LLMs) offer significant potential, their direct application in healthcare is limited by issues like hallucinations and lack of domain-specific knowledge. Retrieval-Augmented Generation (RAG) addresses these challenges by grounding LLMs with external knowledge, and recent lightweight RAG-based CDSS have shown promise. Building on this, we propose Enhanced Clinical RAG-LLM (ECRAG-LLM), a novel system designed to elevate performance in complex clinical scenarios. ECRAG-LLM utilizes a robust yet lightweight Mistral-based LLM, integrated with a multi-stage instruction tuning strategy that first adapts to general medical knowledge and then reinforces context-aware and causal reasoning using a custom dataset of structured clinical cases. We employ BioSimCSE for domain-specific embeddings and introduce an enhanced RAG architecture featuring hybrid retrieval, cross-encoder-based contextual re-ranking, and context summarization to optimize retrieved information. Extensive experiments on medical benchmarks demonstrate that ECRAG-LLM consistently outperforms baseline lightweight fine-tuned LLMs, achieving significant improvements in diagnostic accuracy, treatment appropriateness, and explanatory quality, particularly in tasks requiring deep clinical reasoning. An ablation study confirms the synergistic contributions of our innovations, and an error analysis highlights a substantial reduction in critical errors, positioning ECRAG-LLM as a more reliable and intelligent solution for resource-constrained clinical environments.</jats:p>",
+        "DOI": "10.20944/preprints202602.0996.v1",
+        "type": "posted-content",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              13
+            ]
+          ],
+          "date-time": "2026-02-13T02:07:06Z",
+          "timestamp": 1770948426000
+        },
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Clinical Large Language Models with Multi-Stage Instruction Tuning and Advanced Retrieval-Augmented Generation"
+        ],
+        "prefix": "10.20944",
+        "author": [
+          {
+            "given": "Donald",
+            "family": "Martin",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Blake",
+            "family": "Bowman",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "1968",
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              13
+            ]
+          ],
+          "date-time": "2026-02-13T02:08:03Z",
+          "timestamp": 1770948483000
+        },
+        "score": 36.2213,
+        "resource": {
+          "primary": {
+            "URL": "https://www.preprints.org/manuscript/202602.0996/v1"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              12
+            ]
+          ]
+        },
+        "references-count": 0,
+        "URL": "https://doi.org/10.20944/preprints202602.0996.v1",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              12
+            ]
+          ]
+        },
+        "subtype": "preprint"
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              1,
+              21
+            ]
+          ],
+          "date-time": "2026-01-21T23:47:37Z",
+          "timestamp": 1769039257934,
+          "version": "3.49.0"
+        },
+        "reference-count": 22,
+        "publisher": "EDP Sciences",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  1,
+                  21
+                ]
+              ],
+              "date-time": "2026-01-21T00:00:00Z",
+              "timestamp": 1768953600000
+            },
+            "content-version": "vor",
+            "delay-in-days": 20,
+            "URL": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        ],
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "short-container-title": [
+          "E3S Web Conf."
+        ],
+        "published-print": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "abstract": "<jats:p>Building energy models (BEMs) are crucial for design and analysis but often require considerable time and expertise due to reliance on specialized software and manual configuration. To address these challenges, this study proposes a framework based on large language model (LLM) with retrieval-augmented generation for automating building energy modeling. The proposed framework leverages the advanced natural language processing capabilities of LLM to parse user inputs expressed in natural language. Historical BEMs that match these requirements are retrieved from a feature database, providing reference data to the LLM to enhance the accuracy and adaptability of the generated results. This approach enables the rapid construction of BEMs tailored to user specifications. Experimental results demonstrate that the modeling time is reduced from several hours, which is typical of traditional manual methods, to just a few minutes, resulting in a significant improvement in efficiency. Furthermore, the accuracy of the load simulations is highly consistent with the results from manual modeling, confirming the reliability of this method in real-world applications. This framework offers an efficient and intelligent solution for building energy analysis and simulation, highlighting the substantial potential of large language model in advancing building simulation and performance modeling.</jats:p>",
+        "DOI": "10.1051/e3sconf/202668908004",
+        "type": "journal-article",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              1,
+              21
+            ]
+          ],
+          "date-time": "2026-01-21T08:51:07Z",
+          "timestamp": 1768985467000
+        },
+        "page": "08004",
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "A large language model-based framework with retrieval-augmented generation for automated building energy modeling"
+        ],
+        "prefix": "10.1051",
+        "volume": "689",
+        "author": [
+          {
+            "given": "Yake",
+            "family": "Zhang",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "School of Mechanical Engineering, Tongji University",
+                "place": [
+                  "China"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Peng",
+            "family": "Xu",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "School of Mechanical Engineering, Tongji University",
+                "place": [
+                  "China"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "250",
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              1,
+              21
+            ]
+          ]
+        },
+        "reference": [
+          {
+            "key": "R1",
+            "doi-asserted-by": "crossref",
+            "first-page": "333",
+            "DOI": "10.1007/s12273-021-0813-8",
+            "volume": "15",
+            "author": "Ding",
+            "year": "2022",
+            "journal-title": "Build. Simul."
+          },
+          {
+            "key": "R2",
+            "doi-asserted-by": "crossref",
+            "first-page": "47",
+            "DOI": "10.1016/j.enbuild.2016.12.002",
+            "volume": "138",
+            "author": "Dahanayake",
+            "year": "2017",
+            "journal-title": "Energy Build."
+          },
+          {
+            "key": "R3",
+            "doi-asserted-by": "crossref",
+            "first-page": "319",
+            "DOI": "10.1016/S0378-7788(00)00114-6",
+            "volume": "33",
+            "author": "Crawley",
+            "year": "2001",
+            "journal-title": "Energy Build."
+          },
+          {
+            "key": "R4",
+            "first-page": "24",
+            "volume": "26",
+            "author": "Li",
+            "year": "2010",
+            "journal-title": "Build. Sci."
+          },
+          {
+            "key": "R5",
+            "first-page": "213",
+            "volume": "28",
+            "author": "Zhu",
+            "year": "2012",
+            "journal-title": "Build. Sci."
+          },
+          {
+            "key": "R6",
+            "first-page": "113",
+            "volume": "44",
+            "author": "Zhou",
+            "year": "2014",
+            "journal-title": "Heat. Vent. Air Cond."
+          },
+          {
+            "key": "R7",
+            "first-page": "1877",
+            "volume": "33",
+            "author": "Brown",
+            "year": "2020",
+            "journal-title": "Adv. Neural Inf. Process. Syst."
+          },
+          {
+            "key": "R8",
+            "doi-asserted-by": "crossref",
+            "first-page": "121",
+            "DOI": "10.1016/j.iotcps.2023.04.003",
+            "volume": "3",
+            "author": "Ray",
+            "year": "2023",
+            "journal-title": "Internet Things Cyber-Phys. Syst."
+          },
+          {
+            "key": "R9",
+            "unstructured": "Touvron H., Lavril T., Izacard G., Martinet X., Lachaux M.-A., Lacroix T., Rozi\u00e8re B., Goyal N., Hambro E., Azhar F., Rodriguez A., Joulin A., Grave E., and Lample G., (2023)."
+          },
+          {
+            "key": "R10",
+            "unstructured": "Ouyang L., Wu J., Jiang X., Almeida D., Wainwright C. L., Mishkin P., Zhang C., Agarwal S., Slama K., Ray A., Schulman J., Hilton J., Kelton F., Miller L., Simens M., Askell A., Welinder P., Christiano P., Leike J., and Lowe R., (n.d.)."
+          },
+          {
+            "key": "R11",
+            "doi-asserted-by": "crossref",
+            "first-page": "123431",
+            "DOI": "10.1016/j.apenergy.2024.123431",
+            "volume": "367",
+            "author": "Jiang",
+            "year": "2024",
+            "journal-title": "Appl. Energy"
+          },
+          {
+            "key": "R12",
+            "unstructured": "Ling C., Zhao X., Lu J., Deng C., Zheng C., Wang J., Chowdhury T., Li Y., Cui H., Zhang X., Zhao T., Panalkar A., Cheng W., Wang H., Liu Y., Chen Z., Chen H., White C., Gu Q., Pei J., and Zhao L., (2023)."
+          },
+          {
+            "issue": "195",
+            "key": "R13",
+            "first-page": "1",
+            "volume": "55",
+            "author": "Liu",
+            "year": "2023",
+            "journal-title": "ACM Comput Surv"
+          },
+          {
+            "key": "R14",
+            "unstructured": "Hu E. J., Shen Y., Wallis P., Allen-Zhu Z., Li Y., Wang S., Wang L., and Chen W., (2021)."
+          },
+          {
+            "key": "R15",
+            "unstructured": "Zhao W. X., Zhou K., Li J., Tang T., Wang X., Hou Y., Min Y., Zhang B., Zhang J., Dong Z., Du Y., Yang C., Chen Y., Chen Z., Jiang J., Ren R., Li Y., Tang X., Liu Z., Liu P., Nie J.-Y., and Wen J.-R., (2023)."
+          },
+          {
+            "key": "R16",
+            "doi-asserted-by": "crossref",
+            "first-page": "e46939",
+            "DOI": "10.2196/46939",
+            "volume": "9",
+            "author": "Nov",
+            "year": "2023",
+            "journal-title": "JMIR Med. Educ."
+          },
+          {
+            "key": "R17",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Chen S., Kann B. H., Foote M. B., Aerts H. J., Savova G. K., Mak R. H., and Bitterman D. S., The Utility of ChatGPT for Cancer Treatment Information (Health Informatics, 2023).",
+            "DOI": "10.1101/2023.03.16.23287316"
+          },
+          {
+            "key": "R18",
+            "unstructured": "Li Y., Li Z., Zhang K., Dan R., Jiang S., and Zhang Y., (2023). 19. OpenAI, (2023)."
+          },
+          {
+            "key": "R20",
+            "doi-asserted-by": "crossref",
+            "first-page": "010132",
+            "DOI": "10.1103/PhysRevPhysEducRes.19.010132",
+            "volume": "19",
+            "author": "Kortemeyer",
+            "year": "2023",
+            "journal-title": "Phys. Rev. Phys. Educ. Res."
+          },
+          {
+            "key": "R21",
+            "unstructured": "Bordt S. and von Luxburg U., (2023)."
+          },
+          {
+            "key": "R22",
+            "unstructured": "Yu F., Quartey L., and Schilder F., (2022)."
+          },
+          {
+            "key": "R23",
+            "unstructured": "Reimers N. and Gurevych I., (2019)."
+          }
+        ],
+        "container-title": [
+          "E3S Web of Conferences"
+        ],
+        "link": [
+          {
+            "URL": "https://www.e3s-conferences.org/10.1051/e3sconf/202668908004/pdf",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              1,
+              21
+            ]
+          ],
+          "date-time": "2026-01-21T08:53:59Z",
+          "timestamp": 1768985639000
+        },
+        "score": 35.761086,
+        "resource": {
+          "primary": {
+            "URL": "https://www.e3s-conferences.org/10.1051/e3sconf/202668908004"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "references-count": 22,
+        "alternative-id": [
+          "e3sconf_ishvac2026_08004"
+        ],
+        "URL": "https://doi.org/10.1051/e3sconf/202668908004",
+        "ISSN": [
+          "2267-1242"
+        ],
+        "issn-type": [
+          {
+            "value": "2267-1242",
+            "type": "electronic"
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        }
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              13
+            ]
+          ],
+          "date-time": "2026-03-13T07:59:39Z",
+          "timestamp": 1773388779743,
+          "version": "3.50.1"
+        },
+        "reference-count": 15,
+        "publisher": "IEEE",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2025,
+                  12,
+                  18
+                ]
+              ],
+              "date-time": "2025-12-18T00:00:00Z",
+              "timestamp": 1766016000000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-029"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2025,
+                  12,
+                  18
+                ]
+              ],
+              "date-time": "2025-12-18T00:00:00Z",
+              "timestamp": 1766016000000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-037"
+          }
+        ],
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2025,
+              12,
+              18
+            ]
+          ]
+        },
+        "DOI": "10.1109/raai67517.2025.11423031",
+        "type": "proceedings-article",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              12
+            ]
+          ],
+          "date-time": "2026-03-12T20:31:25Z",
+          "timestamp": 1773347485000
+        },
+        "page": "130-134",
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Graph Your Way to Inspiration: Integrating Co-Author Graphs with Retrieval-Augmented Generation for Large Language Model Based Scientific Idea Generation"
+        ],
+        "prefix": "10.1109",
+        "author": [
+          {
+            "given": "Pengzhen",
+            "family": "Xie",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "School of Computing, Newcastle University,Newcastle upon Tyne,UK"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Huizhi",
+            "family": "Liang",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "School of Computing, Newcastle University,Newcastle upon Tyne,UK"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "263",
+        "reference": [
+          {
+            "key": "ref1",
+            "volume-title": "IdeaBench: Benchmarking Large Language Models for Research Idea Generation",
+            "author": "Guo",
+            "year": "2024"
+          },
+          {
+            "key": "ref2",
+            "volume-title": "AI Idea Bench 2025: AI Research Idea Generation Benchmark",
+            "author": "Qiu",
+            "year": "2025"
+          },
+          {
+            "key": "ref3",
+            "volume-title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+            "author": "Sun",
+            "year": "2024"
+          },
+          {
+            "key": "ref4",
+            "volume-title": "Synergizing RAG and Reasoning: A Systematic Review",
+            "author": "Gao",
+            "year": "2025"
+          },
+          {
+            "key": "ref5",
+            "volume-title": "Dense X Retrieval: What Retrieval Granularity Should We Use?",
+            "author": "Chen",
+            "year": "2024"
+          },
+          {
+            "key": "ref6",
+            "volume-title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+            "author": "Edge",
+            "year": "2025"
+          },
+          {
+            "key": "ref7",
+            "volume-title": "Retrieval-Augmented Generation with Graphs (GraphRAG)",
+            "author": "Han",
+            "year": "2025"
+          },
+          {
+            "key": "ref8",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1145/1401890.1402008"
+          },
+          {
+            "key": "ref9",
+            "volume-title": "Microsoft academic graph",
+            "year": "2021"
+          },
+          {
+            "key": "ref10",
+            "volume-title": "Open academic graph",
+            "year": "2017"
+          },
+          {
+            "key": "ref11",
+            "volume-title": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery",
+            "author": "Lu",
+            "year": "2024"
+          },
+          {
+            "key": "ref12",
+            "volume-title": "ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models",
+            "author": "Baek",
+            "year": "2025"
+          },
+          {
+            "key": "ref13",
+            "volume-title": "Chain of Ideas: Revolutionizing Research Via Novel Idea Development with LLM Agents",
+            "author": "Li",
+            "year": "2024"
+          },
+          {
+            "key": "ref14",
+            "volume-title": "Scideator: Human-LLM Scientific Idea Generation Grounded in Research-Paper Facet Recombination",
+            "author": "Radensky",
+            "year": "2025"
+          },
+          {
+            "key": "ref15",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1088/1742-5468/2008/10/P10008"
+          }
+        ],
+        "event": {
+          "name": "2025 5th International Conference on Robotics, Automation, and Artificial Intelligence (RAAI)",
+          "location": "Singapore, Singapore",
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                12,
+                18
+              ]
+            ]
+          },
+          "end": {
+            "date-parts": [
+              [
+                2025,
+                12,
+                20
+              ]
+            ]
+          }
+        },
+        "container-title": [
+          "2025 5th International Conference on Robotics, Automation, and Artificial Intelligence (RAAI)"
+        ],
+        "link": [
+          {
+            "URL": "http://xplorestaging.ieee.org/ielx8/11422814/11422997/11423031.pdf?arnumber=11423031",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              13
+            ]
+          ],
+          "date-time": "2026-03-13T05:03:51Z",
+          "timestamp": 1773378231000
+        },
+        "score": 35.35958,
+        "resource": {
+          "primary": {
+            "URL": "https://ieeexplore.ieee.org/document/11423031/"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2025,
+              12,
+              18
+            ]
+          ]
+        },
+        "references-count": 15,
+        "URL": "https://doi.org/10.1109/raai67517.2025.11423031",
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              12,
+              18
+            ]
+          ]
+        }
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              10
+            ]
+          ],
+          "date-time": "2026-04-10T12:05:25Z",
+          "timestamp": 1775822725834,
+          "version": "3.50.1"
+        },
+        "posted": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "group-title": "SSRN",
+        "reference-count": 0,
+        "publisher": "Elsevier BV",
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "abstract": "<jats:p>The proliferation of agentic artificial intelligence systems-characterized by autonomous goal-seeking, tool use, and multi-agent coordination-presents unprecedented challenges to existing legal and financial regulatory frameworks. While traditional AI governance has focused on model-level alignment through training-time interventions such as Reinforcement Learning from Human Feedback (RLHF), the deployment of large language models (LLMs) as persistent agents embedded within socio-technical systems necessitates a paradigm shift toward institutional governance structures. This paper examines the intersection of agentic AI, Retrieval-Augmented Generation (RAG), and their implications for legal accountability and financial market integrity. Through a comprehensive analysis of the Institutional AI framework proposed by Pierucci et al. [1], we argue that alignment must be reconceptualized as a mechanism design problem involving runtime governance graphs, sanction functions, and observable behavioral constraints rather than internalized constitutional values. We address the critical deficit identified by LeCun regarding the absence of world models in current agents, demonstrating how RAG architectures function as externalized epistemic infrastructure that grounds agentic cognition in verifiable data repositories. The paper subsequently interrogates the legal implications of these systems under the European Union's Artificial Intelligence Act (EU AI Act) and the regulatory thresholds established by the Financial Conduct Authority (FCA) and European Central Bank (ECB), proposing justified compliance boundaries for high-risk financial applications. Furthermore, we acknowledge significant governance gaps within Decentralized Finance (DeFi) protocols where institutional oversight mechanisms face structural limitations. By synthesizing technical insights from multi-agent systems, constitutional AI limitations, and offensive security frameworks, this work advances a jurisprudential foundation for agentic AI that prioritizes defensible audit trails, incentive-compatible compliance, and systemic stability over opaque internal alignment guarantees. The analysis concludes that the future of AI governance lies not in perfecting isolated model behavior, but in architecting institutional environments where compliant behavior emerges as the dominant strategy through carefully calibrated payoff landscapes.</jats:p>",
+        "DOI": "10.2139/ssrn.6271858",
+        "type": "posted-content",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              10
+            ]
+          ],
+          "date-time": "2026-04-10T11:23:27Z",
+          "timestamp": 1775820207000
+        },
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Agentic AI, Retrieval-Augmented Generation, and the Institutional Turn: Legal Architectures and Financial Governance in the Age of Distributional AGI"
+        ],
+        "prefix": "10.2139",
+        "author": [
+          {
+            "given": "Marcel",
+            "family": "Osmond",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "78",
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              10
+            ]
+          ],
+          "date-time": "2026-04-10T11:23:27Z",
+          "timestamp": 1775820207000
+        },
+        "score": 35.317577,
+        "resource": {
+          "primary": {
+            "URL": "https://www.ssrn.com/abstract=6271858"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "references-count": 0,
+        "URL": "https://doi.org/10.2139/ssrn.6271858",
+        "published": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "subtype": "preprint"
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              17
+            ]
+          ],
+          "date-time": "2026-04-17T06:48:30Z",
+          "timestamp": 1776408510543,
+          "version": "3.51.2"
+        },
+        "reference-count": 22,
+        "publisher": "IEEE",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  2,
+                  26
+                ]
+              ],
+              "date-time": "2026-02-26T00:00:00Z",
+              "timestamp": 1772064000000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-029"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  2,
+                  26
+                ]
+              ],
+              "date-time": "2026-02-26T00:00:00Z",
+              "timestamp": 1772064000000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-037"
+          }
+        ],
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              26
+            ]
+          ]
+        },
+        "DOI": "10.1109/isiber68248.2026.11470056",
+        "type": "proceedings-article",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              16
+            ]
+          ],
+          "date-time": "2026-04-16T19:50:26Z",
+          "timestamp": 1776369026000
+        },
+        "page": "820-825",
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Enhanced NGINX Log Analysis Using Retrieval-Augmented Generation and Re-Ranking Mechanism with Large Language Model"
+        ],
+        "prefix": "10.1109",
+        "author": [
+          {
+            "given": "Beny",
+            "family": "Ibrani",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "BINUS Graduate Program - Master of Computer Science, Bina Nusantara University,Computer Science Department,Jakarta,Indonesia,11480"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0006-4041-8147",
+            "authenticated-orcid": false,
+            "given": "Karto",
+            "family": "Iskandar",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "School of Computer Science, Bina Nusantara University,Computer Science Department,Jakarta,Indonesia,11480"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "263",
+        "reference": [
+          {
+            "key": "ref1",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1109/tnsm.2023.3236994"
+          },
+          {
+            "key": "ref2",
+            "volume-title": "Web Server Access Log",
+            "author": "Dabbas"
+          },
+          {
+            "key": "ref3",
+            "volume-title": "Know Your RAG: Dataset Taxonomy and Generation Strategies for Evaluating RAG Systems",
+            "author": "de Lima",
+            "year": "2024"
+          },
+          {
+            "key": "ref4",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.34218/ijrcait_07_02_203"
+          },
+          {
+            "key": "ref5",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.3390/app14167055"
+          },
+          {
+            "key": "ref6",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/j.cose.2024.103805"
+          },
+          {
+            "key": "ref7",
+            "author": "Karanjai",
+            "year": "2024",
+            "journal-title": "LogBabylon: A Unified Framework for Cross-Log File Integration and Analysis"
+          },
+          {
+            "key": "ref8",
+            "author": "Wirth",
+            "year": "2000",
+            "journal-title": "CRISP-DM: Towards a Standard Process Model for Data Mining"
+          },
+          {
+            "key": "ref9",
+            "volume-title": "Nginx Documentation"
+          },
+          {
+            "key": "ref10",
+            "volume-title": "ChunkRAG: Novel LLM-Chunk Filtering Method for RAG Systems",
+            "author": "Singh",
+            "year": "2024"
+          },
+          {
+            "key": "ref11",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1145/3589777"
+          },
+          {
+            "key": "ref12",
+            "volume-title": "Tips for Building a RAG Pipeline with NVIDIA AI LangChain AI Endpoints",
+            "author": "Bleiweiss"
+          },
+          {
+            "key": "ref13",
+            "volume-title": "GPT-4 Technical Report",
+            "year": "2023"
+          },
+          {
+            "key": "ref14",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.14778/3749646.3749724"
+          },
+          {
+            "key": "ref15",
+            "volume-title": "A Comprehensive Survey on Vector Database: Storage and Retrieval Technique, Challenge",
+            "author": "Han",
+            "year": "2023"
+          },
+          {
+            "key": "ref16",
+            "volume-title": "Finding a Fair Scoring Function for Top-k Selection: Hardness, Algorithms, and Experiments",
+            "author": "Cai",
+            "year": "2025"
+          },
+          {
+            "key": "ref17",
+            "author": "Madotto",
+            "year": "2021",
+            "journal-title": "Few-Shot Bot: Prompt-Based Learning for Dialogue Systems"
+          },
+          {
+            "key": "ref18",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1109/tvcg.2022.3209479"
+          },
+          {
+            "key": "ref19",
+            "volume-title": "Evaluating Retrieval-Augmented Generation for Question Answering with Large Language Models",
+            "author": "Oro",
+            "year": "2024"
+          },
+          {
+            "key": "ref20",
+            "volume-title": "BERTScore: Evaluating Text Generation with BERT",
+            "author": "Zhang",
+            "year": "2020"
+          },
+          {
+            "key": "ref21",
+            "author": "Powers",
+            "journal-title": "Evaluation: From Precision, Recall And F-Measure To ROC, Informedness, Markedness & Correlation"
+          },
+          {
+            "key": "ref22",
+            "volume-title": "Ground Truth Evaluation based on Questionare on WebServer Log",
+            "author": "Ibrani"
+          }
+        ],
+        "event": {
+          "name": "2026 International Seminar on Intelligent Business and Edge-Computing Research (ISIBER)",
+          "location": "Jakarta, Indonesia",
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                2,
+                26
+              ]
+            ]
+          },
+          "end": {
+            "date-parts": [
+              [
+                2026,
+                2,
+                26
+              ]
+            ]
+          }
+        },
+        "container-title": [
+          "2026 International Seminar on Intelligent Business and Edge-Computing Research (ISIBER)"
+        ],
+        "link": [
+          {
+            "URL": "http://xplorestaging.ieee.org/ielx8/11468350/11469763/11470056.pdf?arnumber=11470056",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              17
+            ]
+          ],
+          "date-time": "2026-04-17T05:53:56Z",
+          "timestamp": 1776405236000
+        },
+        "score": 35.258305,
+        "resource": {
+          "primary": {
+            "URL": "https://ieeexplore.ieee.org/document/11470056/"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              26
+            ]
+          ]
+        },
+        "references-count": 22,
+        "URL": "https://doi.org/10.1109/isiber68248.2026.11470056",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              26
+            ]
+          ]
+        }
+      }
+    ],
+    "items-per-page": 24,
+    "query": {
+      "start-index": 0,
+      "search-terms": "agentic retrieval augmented generation large language model"
+    }
+  }
+}

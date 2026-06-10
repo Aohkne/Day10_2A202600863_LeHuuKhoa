@@ -1,0 +1,40 @@
+{
+  "report_name": "repaired_quality",
+  "total_rows": 11,
+  "checks_passed": 6,
+  "checks_failed": 0,
+  "checks": [
+    {
+      "check": "row_count_gte_4",
+      "passed": true,
+      "value": 11,
+      "threshold": 4
+    },
+    {
+      "check": "paper_id_not_null",
+      "passed": true,
+      "null_count": 0
+    },
+    {
+      "check": "paper_id_unique",
+      "passed": true,
+      "duplicate_count": 0
+    },
+    {
+      "check": "title_not_null",
+      "passed": true,
+      "null_count": 0
+    },
+    {
+      "check": "summary_length_gte_30",
+      "passed": true,
+      "short_count": 0
+    },
+    {
+      "check": "freshness_within_threshold",
+      "passed": true,
+      "stale_count": 0,
+      "threshold_days": 180
+    }
+  ]
+}

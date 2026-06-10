@@ -1,0 +1,40 @@
+{
+  "report_name": "corrupted_quality",
+  "total_rows": 11,
+  "checks_passed": 3,
+  "checks_failed": 3,
+  "checks": [
+    {
+      "check": "row_count_gte_4",
+      "passed": true,
+      "value": 11,
+      "threshold": 4
+    },
+    {
+      "check": "paper_id_not_null",
+      "passed": true,
+      "null_count": 0
+    },
+    {
+      "check": "paper_id_unique",
+      "passed": false,
+      "duplicate_count": 2
+    },
+    {
+      "check": "title_not_null",
+      "passed": true,
+      "null_count": 0
+    },
+    {
+      "check": "summary_length_gte_30",
+      "passed": false,
+      "short_count": 2
+    },
+    {
+      "check": "freshness_within_threshold",
+      "passed": false,
+      "stale_count": 1,
+      "threshold_days": 180
+    }
+  ]
+}

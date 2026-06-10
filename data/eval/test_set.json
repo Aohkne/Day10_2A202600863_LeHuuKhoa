@@ -1,0 +1,299 @@
+[
+  {
+    "id": 1,
+    "question_type": "summary",
+    "question": "What is the paper 'Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference' about?",
+    "ground_truth": "Abstract - This work focuses on the two crucial bottlenecks in Retrieval-Augmented Generation (RAG): high inference latency and expensive computation cost. RAG enhances the factual correctness of Large Language Models (LLMs) by utilizing external knowledge sources; However, the auto-To achieve a goo",
+    "ground_truth_doc_ids": [
+      "10.55041/isjem07213"
+    ]
+  },
+  {
+    "id": 2,
+    "question_type": "authors",
+    "question": "Who authored the paper 'Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference'?",
+    "ground_truth": "Dr. Sumalatha P, Manoj Kumar",
+    "ground_truth_doc_ids": [
+      "10.55041/isjem07213"
+    ]
+  },
+  {
+    "id": 3,
+    "question_type": "date",
+    "question": "When was 'Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference' published on?",
+    "ground_truth": "2026-05-06",
+    "ground_truth_doc_ids": [
+      "10.55041/isjem07213"
+    ]
+  },
+  {
+    "id": 4,
+    "question_type": "summary",
+    "question": "What is the paper 'Retrieval-Augmented Large Language Model Agents for Automated Scientific Literature Review Generation' about?",
+    "ground_truth": "This study investigates a method that integrates retrieval-augmented mechanisms into large language model agents for scientific literature review generation. The approach addresses the limitations of traditional review models that rely on parametric knowledge with insufficient timeliness and limited",
+    "ground_truth_doc_ids": [
+      "10.20944/preprints202604.0339.v1"
+    ]
+  },
+  {
+    "id": 5,
+    "question_type": "authors",
+    "question": "Who authored the paper 'Retrieval-Augmented Large Language Model Agents for Automated Scientific Literature Review Generation'?",
+    "ground_truth": "Ruotong Wang, Nyutian Long, Shunqi Liu, Yuxi Wang, Zhen Qi, Huajun Zhang",
+    "ground_truth_doc_ids": [
+      "10.20944/preprints202604.0339.v1"
+    ]
+  },
+  {
+    "id": 6,
+    "question_type": "date",
+    "question": "When was 'Retrieval-Augmented Large Language Model Agents for Automated Scientific Literature Review Generation' published on?",
+    "ground_truth": "2026-04-06",
+    "ground_truth_doc_ids": [
+      "10.20944/preprints202604.0339.v1"
+    ]
+  },
+  {
+    "id": 7,
+    "question_type": "summary",
+    "question": "What is the paper 'Hybrid Retrieval-Augmented Generation: Semantic and Structural Integration for Large Language Model Reasoning' about?",
+    "ground_truth": "Recent GraphRAG methods based on knowledge graphs (KGs) primarily rely on either under-reasoning or a structural path-level retriever, which prevents them from jointly capturing fine-grained semantic relevance and explicit multi-hop reasoning paths. This separation often results in semantic mismatch",
+    "ground_truth_doc_ids": [
+      "10.3390/app16052244"
+    ]
+  },
+  {
+    "id": 8,
+    "question_type": "authors",
+    "question": "Who authored the paper 'Hybrid Retrieval-Augmented Generation: Semantic and Structural Integration for Large Language Model Reasoning'?",
+    "ground_truth": "Hyewon Lee, Sungsu Lim",
+    "ground_truth_doc_ids": [
+      "10.3390/app16052244"
+    ]
+  },
+  {
+    "id": 9,
+    "question_type": "date",
+    "question": "When was 'Hybrid Retrieval-Augmented Generation: Semantic and Structural Integration for Large Language Model Reasoning' published on?",
+    "ground_truth": "2026-02-26",
+    "ground_truth_doc_ids": [
+      "10.3390/app16052244"
+    ]
+  },
+  {
+    "id": 10,
+    "question_type": "summary",
+    "question": "What is the paper 'Clinical Large Language Models with Multi-Stage Instruction Tuning and Advanced Retrieval-Augmented Generation' about?",
+    "ground_truth": "The demand for efficient and accurate Clinical Decision Support Systems (CDSS) is growing rapidly, driven by the escalating volume of medical data. While Large Language Models (LLMs) offer significant potential, their direct application in healthcare is limited by issues like hallucinations and lack",
+    "ground_truth_doc_ids": [
+      "10.20944/preprints202602.0996.v1"
+    ]
+  },
+  {
+    "id": 11,
+    "question_type": "authors",
+    "question": "Who authored the paper 'Clinical Large Language Models with Multi-Stage Instruction Tuning and Advanced Retrieval-Augmented Generation'?",
+    "ground_truth": "Donald Martin, Blake Bowman",
+    "ground_truth_doc_ids": [
+      "10.20944/preprints202602.0996.v1"
+    ]
+  },
+  {
+    "id": 12,
+    "question_type": "date",
+    "question": "When was 'Clinical Large Language Models with Multi-Stage Instruction Tuning and Advanced Retrieval-Augmented Generation' published on?",
+    "ground_truth": "2026-02-12",
+    "ground_truth_doc_ids": [
+      "10.20944/preprints202602.0996.v1"
+    ]
+  },
+  {
+    "id": 13,
+    "question_type": "summary",
+    "question": "What is the paper 'A Survey of Agentic GraphRAG: From Retrieval-augmented Generation to Graph-native Agents' about?",
+    "ground_truth": "&lt;div&gt; This survey provides a comprehensive analysis of Agentic GraphRAG, an emerging paradigm that integrates Graph-based Retrieval-Augmented Generation (RAG) with Agentic RAG.&amp;nbsp;&lt;span&gt;While large language models know a lot, their knowledge is frozen at training time and they ofte",
+    "ground_truth_doc_ids": [
+      "10.2139/ssrn.6713979"
+    ]
+  },
+  {
+    "id": 14,
+    "question_type": "authors",
+    "question": "Who authored the paper 'A Survey of Agentic GraphRAG: From Retrieval-augmented Generation to Graph-native Agents'?",
+    "ground_truth": "Zihan Chen, Lei Zheng, Di Zhu",
+    "ground_truth_doc_ids": [
+      "10.2139/ssrn.6713979"
+    ]
+  },
+  {
+    "id": 15,
+    "question_type": "date",
+    "question": "When was 'A Survey of Agentic GraphRAG: From Retrieval-augmented Generation to Graph-native Agents' published on?",
+    "ground_truth": "2026-01-01",
+    "ground_truth_doc_ids": [
+      "10.2139/ssrn.6713979"
+    ]
+  },
+  {
+    "id": 16,
+    "question_type": "summary",
+    "question": "What is the paper 'A large language model-based framework with retrieval-augmented generation for automated building energy modeling' about?",
+    "ground_truth": "Building energy models (BEMs) are crucial for design and analysis but often require considerable time and expertise due to reliance on specialized software and manual configuration. To address these challenges, this study proposes a framework based on large language model (LLM) with retrieval-augmen",
+    "ground_truth_doc_ids": [
+      "10.1051/e3sconf/202668908004"
+    ]
+  },
+  {
+    "id": 17,
+    "question_type": "authors",
+    "question": "Who authored the paper 'A large language model-based framework with retrieval-augmented generation for automated building energy modeling'?",
+    "ground_truth": "Yake Zhang, Peng Xu",
+    "ground_truth_doc_ids": [
+      "10.1051/e3sconf/202668908004"
+    ]
+  },
+  {
+    "id": 18,
+    "question_type": "date",
+    "question": "When was 'A large language model-based framework with retrieval-augmented generation for automated building energy modeling' published on?",
+    "ground_truth": "2026-01-01",
+    "ground_truth_doc_ids": [
+      "10.1051/e3sconf/202668908004"
+    ]
+  },
+  {
+    "id": 19,
+    "question_type": "summary",
+    "question": "What is the paper 'AI-Powered Smart Advisory System for Precision Agriculture Using Large Language Models and Retrieval-Augmented Generation' about?",
+    "ground_truth": "An AI-powered smart advisory system for Precision Agriculture leveraging Large Language Models and Retrieval-Augmented Generation is presented in this paper. The proposed framework generates personalized, contextual, and explainable agricultural recommendations based on farmers' queries as well as s",
+    "ground_truth_doc_ids": [
+      "10.2139/ssrn.6761739"
+    ]
+  },
+  {
+    "id": 20,
+    "question_type": "authors",
+    "question": "Who authored the paper 'AI-Powered Smart Advisory System for Precision Agriculture Using Large Language Models and Retrieval-Augmented Generation'?",
+    "ground_truth": "Jahnavi Bellapukonda",
+    "ground_truth_doc_ids": [
+      "10.2139/ssrn.6761739"
+    ]
+  },
+  {
+    "id": 21,
+    "question_type": "date",
+    "question": "When was 'AI-Powered Smart Advisory System for Precision Agriculture Using Large Language Models and Retrieval-Augmented Generation' published on?",
+    "ground_truth": "2026-01-01",
+    "ground_truth_doc_ids": [
+      "10.2139/ssrn.6761739"
+    ]
+  },
+  {
+    "id": 22,
+    "question_type": "summary",
+    "question": "What is the paper 'Agentic AI, Retrieval-Augmented Generation, and the Institutional Turn: Legal Architectures and Financial Governance in the Age of Distributional AGI' about?",
+    "ground_truth": "The proliferation of agentic artificial intelligence systems-characterized by autonomous goal-seeking, tool use, and multi-agent coordination-presents unprecedented challenges to existing legal and financial regulatory frameworks. While traditional AI governance has focused on model-level alignment",
+    "ground_truth_doc_ids": [
+      "10.2139/ssrn.6271858"
+    ]
+  },
+  {
+    "id": 23,
+    "question_type": "authors",
+    "question": "Who authored the paper 'Agentic AI, Retrieval-Augmented Generation, and the Institutional Turn: Legal Architectures and Financial Governance in the Age of Distributional AGI'?",
+    "ground_truth": "Marcel Osmond",
+    "ground_truth_doc_ids": [
+      "10.2139/ssrn.6271858"
+    ]
+  },
+  {
+    "id": 24,
+    "question_type": "date",
+    "question": "When was 'Agentic AI, Retrieval-Augmented Generation, and the Institutional Turn: Legal Architectures and Financial Governance in the Age of Distributional AGI' published on?",
+    "ground_truth": "2026-01-01",
+    "ground_truth_doc_ids": [
+      "10.2139/ssrn.6271858"
+    ]
+  },
+  {
+    "id": 25,
+    "question_type": "summary",
+    "question": "What is the paper 'Agentic Retrieval-Augmented Generation Systems for Medical Decision Support: A Comprehensive Survey' about?",
+    "ground_truth": "The introduction of Agentic Retrieval-Augmented Generation Technology is a breakthrough in the field of Medical Artificial Intelligence, allowing autonomous agents to coordinate complex clinical workflows, integrate evidence into the patient\u2019s care cycle, and supply decision-making support to health",
+    "ground_truth_doc_ids": [
+      "10.2139/ssrn.6386988"
+    ]
+  },
+  {
+    "id": 26,
+    "question_type": "authors",
+    "question": "Who authored the paper 'Agentic Retrieval-Augmented Generation Systems for Medical Decision Support: A Comprehensive Survey'?",
+    "ground_truth": "Venkitesh S. Anand, Akhil V. V.",
+    "ground_truth_doc_ids": [
+      "10.2139/ssrn.6386988"
+    ]
+  },
+  {
+    "id": 27,
+    "question_type": "date",
+    "question": "When was 'Agentic Retrieval-Augmented Generation Systems for Medical Decision Support: A Comprehensive Survey' published on?",
+    "ground_truth": "2026-01-01",
+    "ground_truth_doc_ids": [
+      "10.2139/ssrn.6386988"
+    ]
+  },
+  {
+    "id": 28,
+    "question_type": "summary",
+    "question": "What is the paper 'Patch-Aware Retrieval-Augmented Generation for Large Language Model Decision Support in Transportation Infrastructure Delivery' about?",
+    "ground_truth": "Transportation infrastructure agencies rely on large, frequently updated specification documents to support materials acceptance, contract administration, and construction compliance. However, after the base specifications are published, agencies may issue official amendment bulletins that revise, r",
+    "ground_truth_doc_ids": [
+      "10.2139/ssrn.6741395"
+    ]
+  },
+  {
+    "id": 29,
+    "question_type": "authors",
+    "question": "Who authored the paper 'Patch-Aware Retrieval-Augmented Generation for Large Language Model Decision Support in Transportation Infrastructure Delivery'?",
+    "ground_truth": "Dan Liu, Hao Wang, Hao Frank Yang, Maria Santo, Bin Hu, Giri Venkiteela",
+    "ground_truth_doc_ids": [
+      "10.2139/ssrn.6741395"
+    ]
+  },
+  {
+    "id": 30,
+    "question_type": "date",
+    "question": "When was 'Patch-Aware Retrieval-Augmented Generation for Large Language Model Decision Support in Transportation Infrastructure Delivery' published on?",
+    "ground_truth": "2026-01-01",
+    "ground_truth_doc_ids": [
+      "10.2139/ssrn.6741395"
+    ]
+  },
+  {
+    "id": 31,
+    "question_type": "summary",
+    "question": "What is the paper 'Metode Retrieval-Augmented Generation dalam Pengembangan Chatbot Large Language Model pada Service Informasi Publik Disdukcapil Anambas' about?",
+    "ground_truth": "Layanan administrasi kependudukan di Kabupaten Kepulauan Anambas menghadapi tantangan besar terkait keterbatasan akses informasi yang disebabkan oleh kondisi geografis. Informasi layanan pada website resmi Disdukcapil yang bersifat pasif seringkali menyulitkan masyarakat untuk memperoleh jawaban yan",
+    "ground_truth_doc_ids": [
+      "10.36085/jsai.v9i1.9632"
+    ]
+  },
+  {
+    "id": 32,
+    "question_type": "authors",
+    "question": "Who authored the paper 'Metode Retrieval-Augmented Generation dalam Pengembangan Chatbot Large Language Model pada Service Informasi Publik Disdukcapil Anambas'?",
+    "ground_truth": "Muhammad Habsyi Mubarak, Joko Sutopo",
+    "ground_truth_doc_ids": [
+      "10.36085/jsai.v9i1.9632"
+    ]
+  },
+  {
+    "id": 33,
+    "question_type": "date",
+    "question": "When was 'Metode Retrieval-Augmented Generation dalam Pengembangan Chatbot Large Language Model pada Service Informasi Publik Disdukcapil Anambas' published on?",
+    "ground_truth": "2025-12-30",
+    "ground_truth_doc_ids": [
+      "10.36085/jsai.v9i1.9632"
+    ]
+  }
+]

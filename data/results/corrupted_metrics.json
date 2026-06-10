@@ -1,0 +1,10 @@
+{
+  "samples": 33,
+  "retrieval_hit_rate": 0.8181818181818182,
+  "mean_token_f1": 0.6872543996547629,
+  "judge_accuracy": 0.7272727272727273,
+  "mean_judge_score": 3.5454545454545454,
+  "ragas": {
+    "skipped": "Set RUN_RAGAS=1 to enable the slower Ragas pass."
+  }
+}

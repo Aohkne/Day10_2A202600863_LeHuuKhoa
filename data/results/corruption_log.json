@@ -1,0 +1,29 @@
+[
+  {
+    "corruption": "drop_latest_records",
+    "rows_dropped": 2
+  },
+  {
+    "corruption": "blank_summary",
+    "rows_affected": 1,
+    "indices": [
+      1
+    ]
+  },
+  {
+    "corruption": "inject_noise_summary",
+    "rows_affected": 1
+  },
+  {
+    "corruption": "truncate_title",
+    "rows_affected": 1
+  },
+  {
+    "corruption": "stale_published_date",
+    "rows_affected": 1
+  },
+  {
+    "corruption": "add_duplicates",
+    "rows_added": 2
+  }
+]
