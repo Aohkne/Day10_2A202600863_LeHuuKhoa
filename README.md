@@ -41,3 +41,38 @@ pip install -r requirements.txt
 ```
 
 Nếu code chưa chạy được thì đó là bình thường. Các bạn cần hoàn thành các file pseudo-code trước, sau đó mới có thể chạy end-to-end.
+
+## CLI options
+
+Cả hai entrypoint đều nhận thêm flag để reproduce dễ hơn mà không cần sửa `.env`:
+
+```bash
+uv run python script/run_phase1.py --help
+uv run python script/run_corruption_flow.py --help
+```
+
+Ví dụ:
+
+```bash
+# Refetch raw data từ Crossref thay vì dùng cache, và bật RAGAS
+uv run python script/run_phase1.py --refresh-source --run-ragas
+
+# Chạy corruption flow với provider/model khác mà không cần đổi .env
+uv run python script/run_corruption_flow.py --provider gemini --model gemini-2.5-flash
+```
+
+## Chạy test
+
+Bộ unit test bao phủ các hàm thuần (cleaning, corruption, metrics, quality, testset, config, reporting)
+mà không cần gọi API bên ngoài hay LLM:
+
+```bash
+uv run pytest tests/ -q
+```
+
+Hoặc dùng `pip`:
+
+```bash
+pip install pytest
+pytest tests/ -q
+```

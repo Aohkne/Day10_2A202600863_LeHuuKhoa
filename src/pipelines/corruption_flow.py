@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import ast
 from datetime import UTC, datetime
 
 import pandas as pd
@@ -36,7 +37,7 @@ def main() -> None:
     for col in ["authors", "categories"]:
         if col in baseline_df.columns:
             baseline_df[col] = baseline_df[col].apply(
-                lambda x: eval(x) if isinstance(x, str) and x.startswith("[") else x
+                lambda x: ast.literal_eval(x) if isinstance(x, str) and x.startswith("[") else x
             )
 
     # Load baseline metrics
@@ -129,6 +130,7 @@ def main() -> None:
         repaired_quality=repaired_quality,
         corrupted_freshness=corrupted_freshness,
         repaired_freshness=repaired_freshness,
+        corruption_log=read_json(settings.paths.corruption_log),
     )
     print(f"[INFO] Comparison report saved to {settings.paths.comparison_report}")
 
